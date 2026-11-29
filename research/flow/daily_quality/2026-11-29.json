@@ -1,11 +1,7 @@
 {
-  "generated_utc": "2026-11-29T03:06:58+00:00",
+  "generated_utc": "2026-11-29T12:14:34+00:00",
   "signals_expected_in_monitored_window": 32,
   "slots_not_recorded_utc": [
-    "2026-11-28T03:45:00+00:00",
-    "2026-11-28T06:45:00+00:00",
-    "2026-11-28T09:45:00+00:00",
-    "2026-11-28T10:30:00+00:00",
     "2026-11-28T13:30:00+00:00",
     "2026-11-28T15:00:00+00:00",
     "2026-11-28T15:45:00+00:00",
@@ -14,27 +10,33 @@
     "2026-11-28T21:45:00+00:00",
     "2026-11-29T00:00:00+00:00",
     "2026-11-29T00:45:00+00:00",
-    "2026-11-29T02:15:00+00:00"
+    "2026-11-29T02:15:00+00:00",
+    "2026-11-29T03:45:00+00:00",
+    "2026-11-29T04:30:00+00:00",
+    "2026-11-29T06:00:00+00:00",
+    "2026-11-29T06:45:00+00:00",
+    "2026-11-29T09:45:00+00:00",
+    "2026-11-29T11:15:00+00:00"
   ],
   "status": "review",
-  "paper_records": 40,
+  "paper_records": 46,
   "simulated_fills": 1,
   "paper_invalid_records": [],
   "paper_warnings": [
     "funding-input continuity gap; see per-series counts",
-    "13 missed shadow reporting slots since first ledger or last 24h; no replay",
+    "15 missed shadow reporting slots since first ledger or last 24h; no replay",
     "published 15m snapshot older than one hour"
   ],
   "paper_last": {
-    "signal_at": "2026-11-29T09:30:00+08:00",
-    "confirmed_published_at": "2026-11-29T09:34:36.275304+08:00",
+    "signal_at": "2026-11-29T18:30:00+08:00",
+    "confirmed_published_at": "2026-11-29T19:11:15.962992+08:00",
     "quote": {
-      "exchange_at": "2026-11-29T09:34:36.334397+08:00",
-      "received_at": "2026-11-29T09:34:37.309310+08:00",
-      "bid": 59158.72,
-      "ask": 59158.73,
-      "bid_btc": 0.06027164,
-      "ask_btc": 0.8650463,
+      "exchange_at": "2026-11-29T19:11:16.332358+08:00",
+      "received_at": "2026-11-29T19:11:17.162187+08:00",
+      "bid": 58632.47,
+      "ask": 58632.48,
+      "bid_btc": 1.58415282,
+      "ask_btc": 0.34,
       "source": "https://www.bitstamp.net/api/v2/order_book/btcusd/"
     }
   },
@@ -65,9 +67,9 @@
       "max_drawdown_pct": 0.0
     },
     "buy_hold_10": {
-      "nav_usd": 9971.049403201105,
-      "return_pct": -0.28950596798895667,
-      "max_drawdown_pct": 0.43043471134939226
+      "nav_usd": 9962.375792530243,
+      "return_pct": -0.37624207469756366,
+      "max_drawdown_pct": 0.5135059969170741
     },
     "cash": {
       "nav_usd": 10000.0,
@@ -78,9 +80,7 @@
   "collector_errors": {
     "perp": "HTTP Error 451: ",
     "binance_oi": "HTTP Error 451: ",
-    "bybit_oi": "HTTP Error 403: Forbidden",
-    "perp/2026-11-28": "HTTP Error 404: Not Found",
-    "oi/2026-11-28": "HTTP Error 404: Not Found"
+    "bybit_oi": "HTTP Error 403: Forbidden"
   },
   "input_quality": {
     "spot": {
@@ -88,67 +88,58 @@
       "missing": 0,
       "first_12_missing_utc": [],
       "last_event_utc": "2026-11-28T23:45:00+00:00",
-      "age_seconds": 12118,
+      "age_seconds": 44974,
       "status": "available"
     },
     "perp": {
       "trailing_settled_day_expected": 96,
-      "missing": 96,
-      "first_12_missing_utc": [
-        "2026-11-28T00:00:00+00:00",
-        "2026-11-28T00:15:00+00:00",
-        "2026-11-28T00:30:00+00:00",
-        "2026-11-28T00:45:00+00:00",
-        "2026-11-28T01:00:00+00:00",
-        "2026-11-28T01:15:00+00:00",
-        "2026-11-28T01:30:00+00:00",
-        "2026-11-28T01:45:00+00:00",
-        "2026-11-28T02:00:00+00:00",
-        "2026-11-28T02:15:00+00:00",
-        "2026-11-28T02:30:00+00:00",
-        "2026-11-28T02:45:00+00:00"
-      ],
-      "last_event_utc": "2026-11-27T23:45:00+00:00",
-      "age_seconds": 98518,
-      "status": "gap"
+      "missing": 0,
+      "first_12_missing_utc": [],
+      "last_event_utc": "2026-11-28T23:45:00+00:00",
+      "age_seconds": 44974,
+      "status": "available"
     },
     "oi": {
       "trailing_settled_day_expected": 96,
-      "missing": 96,
-      "first_12_missing_utc": [
-        "2026-11-28T00:00:00+00:00",
-        "2026-11-28T00:15:00+00:00",
-        "2026-11-28T00:30:00+00:00",
-        "2026-11-28T00:45:00+00:00",
-        "2026-11-28T01:00:00+00:00",
-        "2026-11-28T01:15:00+00:00",
-        "2026-11-28T01:30:00+00:00",
-        "2026-11-28T01:45:00+00:00",
-        "2026-11-28T02:00:00+00:00",
-        "2026-11-28T02:15:00+00:00",
-        "2026-11-28T02:30:00+00:00",
-        "2026-11-28T02:45:00+00:00"
-      ],
-      "last_event_utc": "2026-11-27T23:45:00+00:00",
-      "age_seconds": 98518,
-      "status": "gap"
+      "missing": 0,
+      "first_12_missing_utc": [],
+      "last_event_utc": "2026-11-28T23:45:00+00:00",
+      "age_seconds": 44974,
+      "status": "available"
     },
     "premium": {
       "trailing_settled_day_expected": 24,
-      "missing": 0,
-      "first_12_missing_utc": [],
+      "missing": 9,
+      "first_12_missing_utc": [
+        "2026-11-29T03:00:00+00:00",
+        "2026-11-29T04:00:00+00:00",
+        "2026-11-29T05:00:00+00:00",
+        "2026-11-29T06:00:00+00:00",
+        "2026-11-29T07:00:00+00:00",
+        "2026-11-29T08:00:00+00:00",
+        "2026-11-29T09:00:00+00:00",
+        "2026-11-29T10:00:00+00:00",
+        "2026-11-29T11:00:00+00:00"
+      ],
       "last_event_utc": "2026-11-29T02:00:00+00:00",
-      "age_seconds": 4018,
-      "status": "available"
+      "age_seconds": 36874,
+      "status": "gap"
     }
   },
   "workflows": {
     "BTC flow research and quality": [
       {
-        "id": 46218861401,
+        "id": 46261219900,
         "event": "schedule",
         "status": "in_progress",
         "conclusion": null,
+        "created_at": "2026-11-29T12:14:26Z"
+      },
+      {
+        "id": 46218861401,
+        "event": "schedule",
+        "status": "completed",
+        "conclusion": "success",
         "created_at": "2026-11-29T03:06:47Z"
       },
       {
@@ -157,13 +148,87 @@
         "status": "completed",
         "conclusion": "success",
         "created_at": "2026-11-29T02:37:51Z"
+      }
+    ],
+    "BTC multiframe shadow observations": [
+      {
+        "id": 46255966351,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T11:11:02Z"
       },
       {
-        "id": 46193620370,
+        "id": 46247705931,
+        "event": "workflow_run",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T09:30:12Z"
+      },
+      {
+        "id": 46243775198,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T08:41:11Z"
+      },
+      {
+        "id": 46238611542,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T07:34:19Z"
+      },
+      {
+        "id": 46229039047,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T05:24:48Z"
+      },
+      {
+        "id": 46221489919,
+        "event": "workflow_dispatch",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T03:41:17Z"
+      },
+      {
+        "id": 46219953156,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-11-28T21:50:31Z"
+        "created_at": "2026-11-29T03:21:00Z"
+      },
+      {
+        "id": 46219322697,
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T03:12:52Z"
+      },
+      {
+        "id": 46212169419,
+        "event": "workflow_run",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T01:39:20Z"
+      }
+    ],
+    "Update BTC candles": [
+      {
+        "id": 46247590065,
+        "event": "schedule",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T09:28:42Z"
+      },
+      {
+        "id": 46212149495,
+        "event": "schedule",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T01:39:04Z"
       }
     ],
     "BTC profitability edge research": [
@@ -192,99 +257,18 @@
         "conclusion": "success",
         "created_at": "2026-11-29T02:36:46Z"
       }
-    ],
-    "BTC multiframe shadow observations": [
-      {
-        "id": 46212169419,
-        "event": "workflow_run",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-29T01:39:20Z"
-      },
-      {
-        "id": 46211799737,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-29T01:34:24Z"
-      },
-      {
-        "id": 46200791003,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T23:16:28Z"
-      },
-      {
-        "id": 46198344330,
-        "event": "schedule",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T22:46:47Z"
-      },
-      {
-        "id": 46192250312,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T21:34:08Z"
-      },
-      {
-        "id": 46186720839,
-        "event": "workflow_run",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T20:30:13Z"
-      },
-      {
-        "id": 46182913673,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T19:46:30Z"
-      },
-      {
-        "id": 46176496994,
-        "event": "push",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T18:33:22Z"
-      },
-      {
-        "id": 46168912588,
-        "event": "schedule",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T17:08:52Z"
-      }
-    ],
-    "Update BTC candles": [
-      {
-        "id": 46212149495,
-        "event": "schedule",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-29T01:39:04Z"
-      },
-      {
-        "id": 46186603329,
-        "event": "schedule",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-11-28T20:28:50Z"
-      }
     ]
   },
   "price_audit": {
     "archived_bars": 178026,
     "snapshot_bars": 192,
-    "overlap_exact_ohlcv": 192,
-    "snapshot_appended": 0,
-    "bitstamp_gap_or_tail_bars": 2,
-    "total_bars": 178028,
+    "overlap_exact_ohlcv": 164,
+    "snapshot_appended": 28,
+    "bitstamp_gap_or_tail_bars": 10,
+    "total_bars": 178064,
     "from": "2021-11-01T00:00:00+08:00",
-    "through_close": "2026-11-29T11:00:00+08:00",
-    "snapshot_close": "2026-11-29T09:30:00+08:00",
+    "through_close": "2026-11-29T20:00:00+08:00",
+    "snapshot_close": "2026-11-29T17:30:00+08:00",
     "archive_close": "2026-11-29T10:30:00+08:00",
     "missing": 0,
     "duplicates": 0,
@@ -293,19 +277,19 @@
   "live_capture_coverage": {
     "spot": {
       "rows_in_request": 95,
-      "first_event_utc": "2026-11-28T03:15:00+00:00",
-      "last_event_utc": "2026-11-29T02:45:00+00:00"
+      "first_event_utc": "2026-11-28T12:15:00+00:00",
+      "last_event_utc": "2026-11-29T11:45:00+00:00"
     },
     "coinbase": {
       "rows_in_request": 96,
-      "first_event_utc": "2026-11-28T03:00:00+00:00",
-      "last_event_utc": "2026-11-29T02:45:00+00:00"
+      "first_event_utc": "2026-11-28T12:00:00+00:00",
+      "last_event_utc": "2026-11-29T11:45:00+00:00"
     },
     "coinbase_bitstamp_15m_premium": {
       "rows_in_request": 96,
-      "first_event_utc": "2026-11-28T03:15:00+00:00",
-      "last_event_utc": "2026-11-29T03:00:00+00:00"
+      "first_event_utc": "2026-11-28T12:15:00+00:00",
+      "last_event_utc": "2026-11-29T12:00:00+00:00"
     }
   },
-  "price_snapshot_age_seconds": 5819
+  "price_snapshot_age_seconds": 9875
 }
