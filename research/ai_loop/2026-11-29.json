@@ -1,0 +1,97 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-11-29",
+  "observed_at_bjt": "2026-11-29T19:14:18+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-11-29.json",
+    "research/ai_loop/2026-11-27.json",
+    "research/ai_loop/2026-11-28.json",
+    "research/ops/receipts/",
+    "latest.json"
+  ],
+  "snapshot": {
+    "daily_generated": "2026-11-29T19:11:19.129594+08:00",
+    "quote": 58632.48,
+    "quote_event": "2026-11-29T19:11:18+08:00",
+    "quote_expired": true,
+    "latest_json_close": "2026-11-29T17:30:00+08:00",
+    "daily_kline_close": "2026-11-29T19:00:00+08:00",
+    "etf_session": "2026-11-27",
+    "etf_total_usd_m": -389,
+    "etf_status_as_archived": "FINAL",
+    "paper_valid": 13,
+    "paper_expected": 24,
+    "receipts": 18,
+    "scheduled": 3,
+    "expected_clock": 115,
+    "eligible_features": 20,
+    "development_3h": 3,
+    "development_6h": 2,
+    "forward": 0
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending_no_trigger_in_screened_pairs",
+      "method": "45 post-registration receipt filenames; screen candidate pairs by filename separation 164–196 minutes, then verify actual OI event separation 165–195 minutes and age <=120 seconds. All 24 candidate pairs read in four batches; no pair passes OI decline >=1.5%. Price filters and executable returns not evaluated because necessary OI condition failed. Filename prefilter not proof of exhaustive event-time coverage outside candidate set.",
+      "candidate_pairs": 24,
+      "oi_changes_pct": [
+        -0.3410345,
+        -0.1915146,
+        0.1501243,
+        -1.0454726,
+        -1.3801695,
+        0.2460774,
+        0.18847,
+        0.4465441,
+        0.4445996,
+        0.3406496,
+        0.3983445,
+        -0.345931,
+        0.0879976,
+        0.0879976,
+        -0.1029757,
+        0.4987984,
+        0.4987984,
+        0.6271812,
+        0.7430173,
+        0.521678,
+        0.3778216,
+        -0.0003709,
+        0.6070925,
+        0.6992369
+      ],
+      "trigger_count_screened": 0,
+      "completed_returns": 0,
+      "independent_sample_requirement": 100,
+      "limitations": "overlapping pairs, sparse sampling, no baseline return evaluation; no falsification or promotion"
+    }
+  ],
+  "analysis": {
+    "prior_snapshot": {
+      "price": 59216.2,
+      "oi_btc": 32388.3616,
+      "funding": 0.0000651097733149,
+      "imbalance": -0.08311826086779997
+    },
+    "current_snapshot": {
+      "price": 58632.48,
+      "oi_btc": 33056.2466,
+      "funding": -0.0000101627151063,
+      "imbalance": -0.10745263648211088
+    },
+    "interpretation": "price down and OI up, sell imbalance and negative indicated funding compatible with selling pressure but not causal or leading evidence; different funding settlement windows",
+    "new_backtest_executed": false,
+    "shadow_active_return_pct": 0,
+    "buy_hold_return_pct": -0.37624207469756366,
+    "cash_return_pct": 0
+  },
+  "hypotheses": [],
+  "next_steps": [
+    "continue frozen trigger scan on new receipts; verify actual event-time coverage and baseline",
+    "prioritize scheduler gaps and Binance 451",
+    "no strategy promotion"
+  ]
+}
