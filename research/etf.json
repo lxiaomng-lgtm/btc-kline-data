@@ -3,28 +3,28 @@
     "recent": "https://farside.co.uk/btc/",
     "history": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   },
-  "observed_at": "2026-11-28T03:30:59.096608+00:00",
+  "observed_at": "2026-11-29T02:37:19.085188+00:00",
   "from": "2024-01-11",
   "through": "2026-11-27",
   "counts": {
-    "HISTORICAL_ONLY": 706,
+    "HISTORICAL_ONLY": 707,
     "NO_FLOW_ROW": 16,
-    "PENDING": 4,
+    "PENDING": 3,
     "FINAL": 13
   },
   "latest_double_verified": {
-    "date": "2026-11-25",
-    "total_usd_m": -453.0
+    "date": "2026-11-27",
+    "total_usd_m": -389.0
   },
   "rounding": "FINAL requires exact displayed sums and two matching pages. The historical-only tolerance is 0.05 USDm per numeric fund plus 0.05 USDm for Total. Dash remains blank; only the pre-listing exceptions can qualify as complete.",
   "same_window": "09:30 to 16:00 fixed New York clock window, including early-close days. Descriptive, no assumed availability.",
   "forward_window": "Entry at 00:00 UTC session date +2 calendar days, hold 24h. Using revised history without original publish timestamps. Descriptive only; gross price moves without trades.",
   "all_years": {
     "same_session": {
-      "n": 719,
-      "pearson_r": 0.3323,
-      "mean_return_pct": -0.06136,
-      "up_pct": 50.209
+      "n": 720,
+      "pearson_r": 0.33392,
+      "mean_return_pct": -0.06491,
+      "up_pct": 50.139
     },
     "late_entry_24h": {
       "n": 719,
@@ -136,10 +136,10 @@
     },
     "2026": {
       "same_session": {
-        "n": 225,
-        "pearson_r": 0.51186,
-        "mean_return_pct": -0.00932,
-        "up_pct": 50.667
+        "n": 226,
+        "pearson_r": 0.51546,
+        "mean_return_pct": -0.02083,
+        "up_pct": 50.442
       },
       "late_entry_24h": {
         "n": 225,
@@ -174,7 +174,7 @@
     }
   },
   "page_sha256": {
-    "recent": "caaefb345b93d1615d344faa46c1231106b8ff3645589c7ad0e2b8ee66c77db2",
-    "history": "7a31c69e8a58d8643e12884dfc8e411df14e15628531dff5efbe065b2c8c0d6a"
+    "recent": "b2b0b9391cf6a1f715dab37489fb1c314df73a69c23456a9e3f063cbddb54b53",
+    "history": "d10e40503ac7de978b04feac03b0ff95571c44d009101272c25810df4bf61235"
   }
 }
