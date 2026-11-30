@@ -1,0 +1,417 @@
+{
+  "date_bjt": "2026-12-01",
+  "recorded_at": "2026-12-01T00:50:08.562001+08:00",
+  "scheduler": {
+    "expected_by_clock": 5,
+    "receipts": 1,
+    "event_receipts": {
+      "push": 1
+    },
+    "github_run_api": {
+      "events": {
+        "push": 1
+      },
+      "run_status": {
+        "in_progress": 1
+      },
+      "queue_wait_seconds": [
+        0
+      ],
+      "api_total": 1,
+      "truncated": false
+    }
+  },
+  "paper_today": {
+    "expected": 0,
+    "valid": 0,
+    "missing_at": [],
+    "coverage_pct": null
+  },
+  "paper_30d": {
+    "eligible_30_complete_days": false,
+    "expected": 108,
+    "valid": 61,
+    "coverage_pct": 56.48148148148148,
+    "accepted": false
+  },
+  "paper_days": {
+    "2026-12-01": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-30": {
+      "expected": 32,
+      "valid": 19,
+      "missing_at": [
+        "2026-11-30T01:15:00+08:00",
+        "2026-11-30T03:30:00+08:00",
+        "2026-11-30T05:00:00+08:00",
+        "2026-11-30T05:45:00+08:00",
+        "2026-11-30T07:15:00+08:00",
+        "2026-11-30T08:45:00+08:00",
+        "2026-11-30T11:45:00+08:00",
+        "2026-11-30T14:00:00+08:00",
+        "2026-11-30T14:45:00+08:00",
+        "2026-11-30T16:15:00+08:00",
+        "2026-11-30T17:45:00+08:00",
+        "2026-11-30T21:30:00+08:00",
+        "2026-11-30T23:45:00+08:00"
+      ],
+      "coverage_pct": 59.375
+    },
+    "2026-11-29": {
+      "expected": 32,
+      "valid": 17,
+      "missing_at": [
+        "2026-11-29T01:15:00+08:00",
+        "2026-11-29T02:45:00+08:00",
+        "2026-11-29T05:45:00+08:00",
+        "2026-11-29T08:00:00+08:00",
+        "2026-11-29T08:45:00+08:00",
+        "2026-11-29T10:15:00+08:00",
+        "2026-11-29T11:45:00+08:00",
+        "2026-11-29T12:30:00+08:00",
+        "2026-11-29T14:00:00+08:00",
+        "2026-11-29T14:45:00+08:00",
+        "2026-11-29T17:45:00+08:00",
+        "2026-11-29T19:15:00+08:00",
+        "2026-11-29T20:45:00+08:00",
+        "2026-11-29T21:30:00+08:00",
+        "2026-11-29T23:45:00+08:00"
+      ],
+      "coverage_pct": 53.125
+    },
+    "2026-11-28": {
+      "expected": 32,
+      "valid": 19,
+      "missing_at": [
+        "2026-11-28T02:00:00+08:00",
+        "2026-11-28T02:45:00+08:00",
+        "2026-11-28T04:15:00+08:00",
+        "2026-11-28T07:15:00+08:00",
+        "2026-11-28T08:45:00+08:00",
+        "2026-11-28T09:30:00+08:00",
+        "2026-11-28T11:45:00+08:00",
+        "2026-11-28T14:45:00+08:00",
+        "2026-11-28T17:45:00+08:00",
+        "2026-11-28T18:30:00+08:00",
+        "2026-11-28T21:30:00+08:00",
+        "2026-11-28T23:00:00+08:00",
+        "2026-11-28T23:45:00+08:00"
+      ],
+      "coverage_pct": 59.375
+    },
+    "2026-11-27": {
+      "expected": 12,
+      "valid": 6,
+      "missing_at": [
+        "2026-11-27T16:15:00+08:00",
+        "2026-11-27T17:45:00+08:00",
+        "2026-11-27T19:15:00+08:00",
+        "2026-11-27T21:30:00+08:00",
+        "2026-11-27T23:00:00+08:00",
+        "2026-11-27T23:45:00+08:00"
+      ],
+      "coverage_pct": 50.0
+    },
+    "2026-11-26": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-25": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-24": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-23": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-22": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-21": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-20": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-19": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-18": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-17": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-16": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-15": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-14": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-13": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-12": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-11": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-10": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-09": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-08": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-07": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-06": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-05": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-04": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-03": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-02": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    },
+    "2026-11-01": {
+      "expected": 0,
+      "valid": 0,
+      "missing_at": [],
+      "coverage_pct": null
+    }
+  },
+  "lifetime_paper_records": 69,
+  "paper_reconciliation_issues": [],
+  "source_quality": {
+    "bitstamp_price": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": 0.934
+    },
+    "coinbase_price": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": 1.145
+    },
+    "bitstamp_15m": {
+      "expected_elapsed_bars": 3,
+      "completeness_pct": 100.0,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 3,
+      "median_live_age_seconds": 308.561
+    },
+    "binance_spot_cvd": {
+      "expected_elapsed_bars": 3,
+      "completeness_pct": 100.0,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 3,
+      "median_live_age_seconds": 308.338
+    },
+    "binance_perpetual_cvd": {
+      "expected_elapsed_bars": 3,
+      "completeness_pct": 0.0,
+      "live_checks": 1,
+      "valid": 0,
+      "failures": 1,
+      "stale": 0,
+      "distinct_event_times": 0,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": null
+    },
+    "binance_oi": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 0,
+      "failures": 1,
+      "stale": 0,
+      "distinct_event_times": 0,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": null
+    },
+    "bybit_oi": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 0,
+      "failures": 1,
+      "stale": 0,
+      "distinct_event_times": 0,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": null
+    },
+    "okx_oi": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": 0.052
+    },
+    "okx_funding": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": 58.489
+    },
+    "okx_btc_contract_taker_delta": {
+      "expected_elapsed_bars": 10,
+      "completeness_pct": 90.0,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 9,
+      "median_live_age_seconds": 308.1
+    },
+    "coinbase_bitstamp_live_premium": {
+      "expected_elapsed_bars": null,
+      "completeness_pct": null,
+      "live_checks": 1,
+      "valid": 1,
+      "failures": 0,
+      "stale": 0,
+      "distinct_event_times": 1,
+      "repeated_reads_same_event": 0,
+      "archive_rows_seen_today": 0,
+      "median_live_age_seconds": null
+    }
+  },
+  "publish_delay_seconds": {
+    "samples": 1,
+    "median": 1203.4929530620575,
+    "maximum": 1203.4929530620575
+  }
+}
