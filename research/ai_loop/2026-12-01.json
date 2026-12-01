@@ -1,0 +1,126 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-01",
+  "observed_at_bjt": "2026-12-01T19:53:32.355+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-12-01.json",
+    "research/ai_loop/2026-11-27.json",
+    "research/ai_loop/2026-11-29.json",
+    "research/ops/receipts/",
+    "BTC plugin"
+  ],
+  "snapshot": {
+    "daily_generated": "2026-12-01T19:15:33.322787+08:00",
+    "archived_price": 61235.3,
+    "latest_trade": 61141.35,
+    "trade_time": "2026-12-01T19:53:20+08:00",
+    "trade_age_seconds": 12.355,
+    "latest_close": "2026-12-01T19:45:00+08:00",
+    "close": 61265.55,
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "missing": 0,
+      "bad_intervals": 0,
+      "invalid_ohlcv": 0
+    },
+    "etf_archived_final": -423.5,
+    "etf_session": "2026-11-30",
+    "paper_today": [
+      9,
+      25
+    ],
+    "paper_coverage_pct": 36,
+    "reported_30d": [
+      61,
+      108
+    ],
+    "quality_count_inconsistency": "daily denominators sum 133, valid 70, reported 30d 108/61; likely excludes current partial day, not independently verified",
+    "receipts": 10,
+    "expected_clock": 116,
+    "scheduled": 1,
+    "eligible_features": 31,
+    "development_3h": 4,
+    "development_6h": 4,
+    "validation_samples": 0,
+    "forward_samples": 0
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending_partial_screen",
+      "method": "seven Dec 1 receipts 03:33:36,04:45:18,06:26:19,06:30:28,07:57:38,09:27:33,10:52:14; actual OI event spacing 165–195 min and age <=120s",
+      "pairs": [
+        [
+          "03:33:36",
+          "06:26:19",
+          -0.3421444265
+        ],
+        [
+          "03:33:36",
+          "06:30:28",
+          -0.3077527706
+        ],
+        [
+          "04:45:18",
+          "07:57:38",
+          -0.8851344909
+        ],
+        [
+          "06:26:19",
+          "09:27:33",
+          -0.2310545353
+        ],
+        [
+          "06:30:28",
+          "09:27:33",
+          -0.2654726505
+        ],
+        [
+          "07:57:38",
+          "10:52:14",
+          -0.5383790123
+        ]
+      ],
+      "screened": 6,
+      "oi_pass": 0,
+      "completed_returns": 0,
+      "limitations": "partial overlapping candidate screen, bulk read exceeded tool call limit; no exhaustive scan, price filters or baseline outcomes; no falsification"
+    }
+  ],
+  "analysis": {
+    "prior_snapshot": {
+      "time": "2026-11-30T18:40:22+08:00",
+      "price": 59592.99,
+      "oi": 32224.7095,
+      "imbalance": -0.000110778278568
+    },
+    "current_snapshot": {
+      "time": "2026-12-01T19:15:33+08:00",
+      "price": 61235.3,
+      "oi": 34565.7914,
+      "imbalance": 0.10991558487385283
+    },
+    "price_change_pct": 2.7558778305972087,
+    "oi_change_pct": 7.264865801195208,
+    "interpretation": "price and OI increase with positive taker imbalance despite prior US session ETF outflow; consistent with leveraged buying pressure, not causal or leading evidence; no synchronous ETF comparison",
+    "shadow_active_nav": 10000,
+    "buy_hold_nav": 10005.1241256732,
+    "cash_nav": 10000,
+    "new_backtest_executed": false
+  },
+  "hypotheses": [],
+  "limitations": [
+    "Nov 30 research file absent 404; not backfilled",
+    "daily snapshot expired at research time",
+    "Binance futures 451 and Bybit 403; spot CVD coverage 75.3247%, OKX taker 78.355%",
+    "no new hypothesis or strategy change"
+  ],
+  "next_steps": [
+    "continue remaining post-registration pair scan",
+    "investigate 10:52–19:15 receipt gap and missing slots",
+    "retain frozen thresholds"
+  ]
+}
