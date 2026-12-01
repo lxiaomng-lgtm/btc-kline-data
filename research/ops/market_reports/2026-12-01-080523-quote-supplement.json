@@ -1,0 +1,36 @@
+{
+  "schema": "btc_market_report_supplement_v1",
+  "record_type": "QUOTE_REFRESH_NONDECISION",
+  "record_created_bjt": "2026-12-01T08:05:23+08:00",
+  "parent_record": "research/ops/market_reports/2026-12-01.json",
+  "append_only": true,
+  "historical_rewrite": false,
+  "market": {
+    "venue": "BITSTAMP:BTCUSD",
+    "last_trade_usd": 59366.91,
+    "trade_at_bjt": "2026-12-01T08:05:21+08:00",
+    "observed_at_bjt": "2026-12-01T08:05:23.931+08:00",
+    "age_seconds": 2.931,
+    "latest_closed_15m_at_bjt": "2026-12-01T08:00:00+08:00",
+    "latest_closed_15m_age_seconds": 323.931,
+    "range_24h_to_0800": {
+      "open": 59927.23,
+      "high": 60566.38,
+      "low": 57794.21,
+      "close": 59539.14,
+      "current_change_vs_open_pct": -0.9350006666
+    },
+    "range_48h": {
+      "high": 60925.44,
+      "low": 57794.21
+    },
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "missing": 0,
+      "invalid_ohlcv": 0
+    }
+  },
+  "decision_effect": "No material change. Frozen 08:03:10 decision remains HOLD for A/B/C, no simulated fills; ETF remains PENDING and no score or account action was revised."
+}
