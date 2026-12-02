@@ -1,0 +1,125 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-02",
+  "observed_at_bjt": "2026-12-02T19:53:55.719+08:00",
+  "sources": {
+    "daily": "093e6ae67ee4b471a7f19c25830519e6c69ce0d7",
+    "quality": "af4da9b9acbb7085a7bcb4b46d49c3d0229e3d2e",
+    "forward": "1d312bb96bfc54f664858b083cab185c0ddffd6a",
+    "hypothesis": "0a533e3ede97bf4ddb7339f38d703666994587b3",
+    "prior": "70b29b2c5d82b9a2f77e967d26368dd7882af856"
+  },
+  "snapshot": {
+    "daily_generated": "2026-12-02T17:16:33.955408+08:00",
+    "daily_expired": true,
+    "trade": 59964.48,
+    "trade_age": 5.719,
+    "close": 59818.29,
+    "close_time": "2026-12-02T19:45:00+08:00",
+    "close_age": 535.719,
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "missing": 0,
+      "bad_intervals": 0,
+      "invalid_ohlcv": 0
+    },
+    "range24": [
+      59422.76,
+      61337.56
+    ],
+    "etf_session": "2026-11-30",
+    "etf_archived": -423.5,
+    "etf_not_reverified": true
+  },
+  "analysis": {
+    "prior": {
+      "price": 61235.3,
+      "oi": 34565.7914,
+      "imbalance": 0.10991558487385283
+    },
+    "current": {
+      "price": 59930.29,
+      "oi": 33272.2558,
+      "imbalance": 0.060399966226016275,
+      "spot_cvd_15m": 25.33128
+    },
+    "price_change_pct": -2.1311400450393814,
+    "oi_change_pct": -3.742242105875815,
+    "interpretation": "price and OI both fell after prior expansion; compatible with deleveraging, not proof of long liquidations or leading signal. Positive taker imbalance and spot CVD are shorter windows, not causal evidence.",
+    "new_backtest_executed": false
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending_partial_screen",
+      "pair": {
+        "start": "2026-12-02T01:57:59.711+08:00",
+        "end": "2026-12-02T04:54:24.637+08:00",
+        "start_oi": 34049.8288,
+        "end_oi": 33878.9817,
+        "age_seconds": [
+          0.102,
+          0.061
+        ],
+        "minutes": 176.41543333333334,
+        "change_pct": -0.5017561204302412
+      },
+      "new_pairs": 1,
+      "oi_pass": 0,
+      "completed_returns": 0,
+      "cumulative_reported_pairs": 31,
+      "limitations": "Dec 2 directory has three receipts; final one at 17:16 is outside window. Additional partial Dec 1 scan found no new pairs among six early receipts. Not exhaustive across all dates; no baseline or valid return samples."
+    }
+  ],
+  "quality": {
+    "today": [
+      2,
+      22
+    ],
+    "prior_full_day": [
+      10,
+      32
+    ],
+    "cumulative_complete_days": [
+      71,
+      140
+    ],
+    "including_today": [
+      73,
+      162
+    ],
+    "scheduler": [
+      3,
+      104
+    ],
+    "scheduled": 1,
+    "receipt_gap_hours": 12.36888888888889,
+    "heartbeat_last": "2026-12-01T07:57:05+08:00",
+    "spot_cvd_pct": 49.27536231884058,
+    "okx_taker_pct": 52.65700483091788,
+    "reconciliation_errors": 0,
+    "lifetime_records": 81
+  },
+  "forward": {
+    "receipts": 89,
+    "eligible": 31,
+    "development_3h": 4,
+    "development_6h": 4,
+    "validation": 0,
+    "forward": 0
+  },
+  "shadow": {
+    "active_nav": 10000,
+    "cash_nav": 10000,
+    "hold_nav": 9983.766193793428,
+    "hold_fills": 1,
+    "active_fills": 0
+  },
+  "hypotheses": [],
+  "next_steps": [
+    "investigate heartbeat and scheduler gap; no configuration changes in this run",
+    "continue frozen pair screen",
+    "no strategy promotion"
+  ]
+}
