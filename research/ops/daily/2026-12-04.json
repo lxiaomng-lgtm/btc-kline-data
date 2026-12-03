@@ -1,31 +1,37 @@
 {
   "date_bjt": "2026-12-04",
-  "recorded_at": "2026-12-04T01:09:44.008661+08:00",
+  "recorded_at": "2026-12-04T02:31:39.099447+08:00",
   "scheduler": {
-    "expected_by_clock": 7,
-    "receipts": 1,
+    "expected_by_clock": 15,
+    "receipts": 2,
     "event_receipts": {
-      "schedule": 1
+      "schedule": 1,
+      "workflow_dispatch": 1
     },
     "github_run_api": {
       "events": {
+        "workflow_dispatch": 1,
         "schedule": 1
       },
       "run_status": {
-        "in_progress": 1
+        "in_progress": 1,
+        "success": 1
       },
       "queue_wait_seconds": [
+        0,
         0
       ],
-      "api_total": 1,
+      "api_total": 2,
       "truncated": false
     }
   },
   "paper_today": {
-    "expected": 0,
-    "valid": 0,
-    "missing_at": [],
-    "coverage_pct": null
+    "expected": 2,
+    "valid": 1,
+    "missing_at": [
+      "2026-12-04T01:15:00+08:00"
+    ],
+    "coverage_pct": 50.0
   },
   "paper_30d": {
     "eligible_30_complete_days": false,
@@ -36,10 +42,12 @@
   },
   "paper_days": {
     "2026-12-04": {
-      "expected": 0,
-      "valid": 0,
-      "missing_at": [],
-      "coverage_pct": null
+      "expected": 2,
+      "valid": 1,
+      "missing_at": [
+        "2026-12-04T01:15:00+08:00"
+      ],
+      "coverage_pct": 50.0
     },
     "2026-12-03": {
       "expected": 32,
@@ -356,63 +364,63 @@
       "coverage_pct": null
     }
   },
-  "lifetime_paper_records": 85,
+  "lifetime_paper_records": 86,
   "paper_reconciliation_issues": [],
   "source_quality": {
     "bitstamp_price": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
       "archive_rows_seen_today": 0,
-      "median_live_age_seconds": 0.752
+      "median_live_age_seconds": 1.1099999999999999
     },
     "coinbase_price": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
       "archive_rows_seen_today": 0,
-      "median_live_age_seconds": 0.321
+      "median_live_age_seconds": 0.6505
     },
     "bitstamp_15m": {
-      "expected_elapsed_bars": 4,
+      "expected_elapsed_bars": 10,
       "completeness_pct": 100.0,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
-      "archive_rows_seen_today": 4,
-      "median_live_age_seconds": 584.007
+      "archive_rows_seen_today": 10,
+      "median_live_age_seconds": 341.3925
     },
     "binance_spot_cvd": {
-      "expected_elapsed_bars": 4,
+      "expected_elapsed_bars": 10,
       "completeness_pct": 100.0,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
-      "archive_rows_seen_today": 4,
-      "median_live_age_seconds": 582.81
+      "archive_rows_seen_today": 10,
+      "median_live_age_seconds": 340.95399999999995
     },
     "binance_perpetual_cvd": {
-      "expected_elapsed_bars": 4,
+      "expected_elapsed_bars": 10,
       "completeness_pct": 0.0,
-      "live_checks": 1,
+      "live_checks": 2,
       "valid": 0,
-      "failures": 1,
+      "failures": 2,
       "stale": 0,
       "distinct_event_times": 0,
       "repeated_reads_same_event": 0,
@@ -422,9 +430,9 @@
     "binance_oi": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
+      "live_checks": 2,
       "valid": 0,
-      "failures": 1,
+      "failures": 2,
       "stale": 0,
       "distinct_event_times": 0,
       "repeated_reads_same_event": 0,
@@ -434,9 +442,9 @@
     "bybit_oi": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
+      "live_checks": 2,
       "valid": 0,
-      "failures": 1,
+      "failures": 2,
       "stale": 0,
       "distinct_event_times": 0,
       "repeated_reads_same_event": 0,
@@ -446,55 +454,55 @@
     "okx_oi": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
       "archive_rows_seen_today": 0,
-      "median_live_age_seconds": 0.088
+      "median_live_age_seconds": 0.08399999999999999
     },
     "okx_funding": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
       "archive_rows_seen_today": 0,
-      "median_live_age_seconds": 38.521
+      "median_live_age_seconds": 33.777
     },
     "okx_btc_contract_taker_delta": {
-      "expected_elapsed_bars": 13,
-      "completeness_pct": 92.3076923076923,
-      "live_checks": 1,
-      "valid": 1,
+      "expected_elapsed_bars": 30,
+      "completeness_pct": 96.66666666666667,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
-      "archive_rows_seen_today": 12,
-      "median_live_age_seconds": 582.4
+      "archive_rows_seen_today": 29,
+      "median_live_age_seconds": 490.528
     },
     "coinbase_bitstamp_live_premium": {
       "expected_elapsed_bars": null,
       "completeness_pct": null,
-      "live_checks": 1,
-      "valid": 1,
+      "live_checks": 2,
+      "valid": 2,
       "failures": 0,
       "stale": 0,
-      "distinct_event_times": 1,
+      "distinct_event_times": 2,
       "repeated_reads_same_event": 0,
       "archive_rows_seen_today": 0,
       "median_live_age_seconds": null
     }
   },
   "publish_delay_seconds": {
-    "samples": 1,
-    "median": 2377.5664780139923,
+    "samples": 2,
+    "median": 2135.5280615091324,
     "maximum": 2377.5664780139923
   }
 }
