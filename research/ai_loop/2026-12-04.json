@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-04",
+  "schema": "btc_ai_loop_v1",
+  "observed_at_bjt": "2026-12-04T19:47:56.282+08:00",
+  "sources": {
+    "daily": "af1688f9c30eae98292051ec21ac057de22b6e6f",
+    "quality": "997b883b091e778aae0929f92e7d0e0c49839d8b",
+    "forward": "9163edce2f88a6a1a3b211196cb03973dd355fe2",
+    "hypothesis": "0a533e3ede97bf4ddb7339f38d703666994587b3"
+  },
+  "spot": {
+    "price": 51044.14,
+    "trade_at": "2026-12-04T19:47:50+08:00",
+    "age_seconds": 6.282,
+    "close": 51183.8,
+    "close_at": "2026-12-04T19:45:00+08:00",
+    "close_age": 176.282,
+    "range24": [
+      50000,
+      55003.65
+    ],
+    "returns_pct": {
+      "m45": 0.024779602,
+      "h3": 1.005041984,
+      "h24": -3.088534869
+    },
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "missing": 0,
+      "bad_intervals": 0,
+      "invalid_ohlcv": 0
+    }
+  },
+  "market_forces": {
+    "scope": "OKX BTC-USDT-SWAP linear only; snapshots not synchronized to current quote",
+    "columns": [
+      "event_bjt",
+      "oi_btc",
+      "oi_usd",
+      "bitstamp_last",
+      "indicated_funding",
+      "okx_all_contracts_3h_imbalance",
+      "binance_spot_45m_delta_btc",
+      "binance_spot_3h_delta_btc",
+      "cvd_end_bjt"
+    ],
+    "rows": [
+      [
+        "2026-12-03T00:46:04.696+08:00",
+        34115.4247,
+        2039048230.4367785,
+        59722.23,
+        0.0000595432179934,
+        -0.02169776235,
+        170.99365,
+        838.03193,
+        "2026-12-03T00:45:00+08:00"
+      ],
+      [
+        "2026-12-03T19:52:34.836+08:00",
+        37786.292,
+        1998199579.0272107,
+        52779.77,
+        -0.0000195903148414,
+        -0.0773113603,
+        188.58938,
+        -2596.51472,
+        "2026-12-03T19:45:00+08:00"
+      ],
+      [
+        "2026-12-04T01:09:42.313+08:00",
+        37545.0314,
+        2024811052.4082913,
+        53909.63,
+        0.0000160961931995,
+        0.0030951974,
+        203.39603,
+        1740.26108,
+        "2026-12-04T01:00:00+08:00"
+      ],
+      [
+        "2026-12-04T02:31:38.564+08:00",
+        38098.6387,
+        1979822429.0926023,
+        51886.49,
+        0.0000675784927851,
+        -0.0393382888,
+        -4.67997,
+        793.26705,
+        "2026-12-04T02:30:00+08:00"
+      ],
+      [
+        "2026-12-04T15:30:26.348+08:00",
+        38018.0457,
+        1954560954.7009923,
+        51373.83,
+        0.0000685561103142,
+        -0.0245644009,
+        141.19405,
+        726.34669,
+        "2026-12-04T15:30:00+08:00"
+      ],
+      [
+        "2026-12-04T17:10:11.419+08:00",
+        37597.7859,
+        1914877794.5585525,
+        50861.61,
+        0.0000410515736933,
+        -0.0475136444,
+        -88.62355,
+        690.47159,
+        "2026-12-04T17:00:00+08:00"
+      ],
+      [
+        "2026-12-04T17:50:27.097+08:00",
+        37491.0771,
+        1902222269.8998117,
+        50629.33,
+        0.0000510757786334,
+        -0.0492978579,
+        -158.88705,
+        156.0157,
+        "2026-12-04T17:45:00+08:00"
+      ]
+    ],
+    "latest_contracts": 3749107.71,
+    "funding_next": "2026-12-05T00:00:00+08:00",
+    "funding_period_hours": 8,
+    "missing": [
+      "BTC long/short liquidation amounts and shares",
+      "Binance perpetual CVD HTTP451",
+      "Binance OI HTTP451",
+      "Bybit OI HTTP403",
+      "aligned OI 45m/3h/24h",
+      "spot 24h CVD"
+    ],
+    "interpretation": "Net native OI expanded through crash relative to pre-crash snapshot despite USD nominal falling; old longs may have closed and been replaced, no identification of side or liquidation. Recent modest contraction not proof of full clearance. Spot CVD windows reset at window start; OKX all contracts imbalance not equivalent to exact perpetual CVD."
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "new_receipts": 6,
+      "eligible_time_pairs": 0,
+      "completed_returns": 0,
+      "prior_reported_pairs": 31,
+      "limitations": "seven receipts including precrash anchor screened; no 165–195 minute pairs; not exhaustive older records"
+    }
+  ],
+  "historical": {
+    "testable_cells": 101,
+    "adjusted_positive": 0,
+    "train": "2022–23",
+    "validation": "2024",
+    "reused": "2025+",
+    "new_backtest": false
+  },
+  "quality": {
+    "today": [
+      4,
+      23
+    ],
+    "prior_day": [
+      2,
+      32
+    ],
+    "cumulative": [
+      77,
+      204
+    ],
+    "scheduler": [
+      5,
+      107
+    ],
+    "spot_cvd_coverage": 47.88732394,
+    "okx_taker_coverage": 50.93457944,
+    "heartbeat": "2026-12-01T07:57:05+08:00",
+    "reconciliation_errors": 0
+  },
+  "forward": {
+    "receipts": 97,
+    "eligible": 31,
+    "development_3h": 4,
+    "development_6h": 4,
+    "validation": 0,
+    "forward": 0
+  },
+  "shadow": {
+    "active_nav": 10000,
+    "cash_nav": 10000,
+    "hold_nav": 9830.468510363007,
+    "active_fills": 0,
+    "hold_fills": 1
+  },
+  "etf": {
+    "session": "2026-12-02",
+    "archived_final_usd_m": 190.2,
+    "not_reverified": true
+  },
+  "hypotheses": [],
+  "limitations": [
+    "no live liquidation or complete five-factor data",
+    "no new hypothesis frozen because no sufficient aligned evidence",
+    "Nov30 and Dec3 research files absent; no backfill"
+  ],
+  "next_steps": [
+    "restore collection continuity separately",
+    "screen remaining archived pairs",
+    "test joint price/OI states only on aligned future data"
+  ],
+  "no_strategy_changes": true
+}
