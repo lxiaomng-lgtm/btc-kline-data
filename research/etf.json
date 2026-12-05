@@ -3,13 +3,13 @@
     "recent": "https://farside.co.uk/btc/",
     "history": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   },
-  "observed_at": "2026-12-04T10:48:44.618118+00:00",
+  "observed_at": "2026-12-05T03:02:35.621630+00:00",
   "from": "2024-01-11",
-  "through": "2026-12-03",
+  "through": "2026-12-04",
   "counts": {
     "HISTORICAL_ONLY": 711,
     "NO_FLOW_ROW": 16,
-    "PENDING": 3,
+    "PENDING": 4,
     "FINAL": 13
   },
   "latest_double_verified": {
@@ -27,10 +27,10 @@
       "up_pct": 50.138
     },
     "late_entry_24h": {
-      "n": 722,
-      "pearson_r": 0.00916,
-      "mean_return_pct": 0.04783,
-      "up_pct": 50.97
+      "n": 723,
+      "pearson_r": 0.00619,
+      "mean_return_pct": 0.0285,
+      "up_pct": 50.899
     },
     "divergence_inflow_btc_down": {
       "n": 165,
@@ -45,10 +45,10 @@
       "up_pct": 48.598
     },
     "agreement_inflow_btc_up": {
-      "n": 255,
-      "pearson_r": -0.00246,
-      "mean_return_pct": 0.14208,
-      "up_pct": 51.765
+      "n": 256,
+      "pearson_r": 0.00843,
+      "mean_return_pct": 0.08713,
+      "up_pct": 51.562
     },
     "agreement_outflow_btc_down": {
       "n": 195,
@@ -142,10 +142,10 @@
         "up_pct": 50.435
       },
       "late_entry_24h": {
-        "n": 228,
-        "pearson_r": 0.00659,
-        "mean_return_pct": -0.21264,
-        "up_pct": 48.246
+        "n": 229,
+        "pearson_r": -0.009,
+        "mean_return_pct": -0.27252,
+        "up_pct": 48.035
       },
       "divergence_inflow_btc_down": {
         "n": 32,
@@ -160,10 +160,10 @@
         "up_pct": 50.0
       },
       "agreement_inflow_btc_up": {
-        "n": 77,
-        "pearson_r": -0.01067,
-        "mean_return_pct": -0.22152,
-        "up_pct": 42.857
+        "n": 78,
+        "pearson_r": 0.01289,
+        "mean_return_pct": -0.3972,
+        "up_pct": 42.308
       },
       "agreement_outflow_btc_down": {
         "n": 81,
@@ -174,7 +174,7 @@
     }
   },
   "page_sha256": {
-    "recent": "762404ad347f6211f02b644c6887a2e4bda29e00e7c361a72130c598fef2026b",
-    "history": "98850085a2fe27fcca4d4c42cfab0554ac10a5bf9f999952fef7c747e9e05dbf"
+    "recent": "145f74727318840f1b51f16cb74922b1f5b98847f5430999f47e1ac8330b63bb",
+    "history": "bc48096de0d7174b4516389fae9a64015ceb0fa1d4d23be0fc6f73320ce183e7"
   }
 }
