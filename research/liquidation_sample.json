@@ -222,5 +222,30 @@
     "liquidated_trade_usd": 0.0,
     "buy_trade_usd": 0.0,
     "sell_trade_usd": 0.0
+  },
+  "2026-12-05T00:00:00+00:00": {
+    "through_exclusive": "2026-12-05T01:00:00+00:00",
+    "first_observed_utc": "2026-12-06T02:42:34+00:00",
+    "verified_trades": 33976,
+    "flags": {
+      "T": 1832,
+      "M": 101,
+      "MT": 1
+    },
+    "liquidated_trade_usd": 10779400.0,
+    "buy_trade_usd": 2638770.0,
+    "sell_trade_usd": 8140630.0
+  },
+  "2026-12-05T12:00:00+00:00": {
+    "through_exclusive": "2026-12-05T13:00:00+00:00",
+    "first_observed_utc": "2026-12-06T02:42:34+00:00",
+    "verified_trades": 35651,
+    "flags": {
+      "T": 89,
+      "M": 38
+    },
+    "liquidated_trade_usd": 377410.0,
+    "buy_trade_usd": 208540.0,
+    "sell_trade_usd": 168870.0
   }
 }

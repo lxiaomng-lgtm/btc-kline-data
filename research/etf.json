@@ -3,34 +3,34 @@
     "recent": "https://farside.co.uk/btc/",
     "history": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   },
-  "observed_at": "2026-12-05T03:02:35.621630+00:00",
+  "observed_at": "2026-12-06T02:42:34.048771+00:00",
   "from": "2024-01-11",
   "through": "2026-12-04",
   "counts": {
-    "HISTORICAL_ONLY": 711,
+    "HISTORICAL_ONLY": 712,
     "NO_FLOW_ROW": 16,
-    "PENDING": 4,
+    "PENDING": 3,
     "FINAL": 13
   },
   "latest_double_verified": {
-    "date": "2026-12-03",
-    "total_usd_m": -715.6
+    "date": "2026-12-04",
+    "total_usd_m": -535.7
   },
   "rounding": "FINAL requires exact displayed sums and two matching pages. The historical-only tolerance is 0.05 USDm per numeric fund plus 0.05 USDm for Total. Dash remains blank; only the pre-listing exceptions can qualify as complete.",
   "same_window": "09:30 to 16:00 fixed New York clock window, including early-close days. Descriptive, no assumed availability.",
   "forward_window": "Entry at 00:00 UTC session date +2 calendar days, hold 24h. Using revised history without original publish timestamps. Descriptive only; gross price moves without trades.",
   "all_years": {
     "same_session": {
-      "n": 724,
-      "pearson_r": 0.33398,
-      "mean_return_pct": -0.06676,
-      "up_pct": 50.138
+      "n": 725,
+      "pearson_r": 0.33841,
+      "mean_return_pct": -0.07477,
+      "up_pct": 50.069
     },
     "late_entry_24h": {
-      "n": 723,
-      "pearson_r": 0.00619,
-      "mean_return_pct": 0.0285,
-      "up_pct": 50.899
+      "n": 724,
+      "pearson_r": 0.01293,
+      "mean_return_pct": 0.02113,
+      "up_pct": 50.829
     },
     "divergence_inflow_btc_down": {
       "n": 165,
@@ -51,10 +51,10 @@
       "up_pct": 51.562
     },
     "agreement_outflow_btc_down": {
-      "n": 195,
-      "pearson_r": -0.00958,
-      "mean_return_pct": 0.07419,
-      "up_pct": 51.795
+      "n": 196,
+      "pearson_r": 0.01297,
+      "mean_return_pct": 0.04671,
+      "up_pct": 51.531
     }
   },
   "by_calendar_year": {
@@ -136,16 +136,16 @@
     },
     "2026": {
       "same_session": {
-        "n": 230,
-        "pearson_r": 0.51408,
-        "mean_return_pct": -0.02744,
-        "up_pct": 50.435
+        "n": 231,
+        "pearson_r": 0.52154,
+        "mean_return_pct": -0.05274,
+        "up_pct": 50.216
       },
       "late_entry_24h": {
-        "n": 229,
-        "pearson_r": -0.009,
-        "mean_return_pct": -0.27252,
-        "up_pct": 48.035
+        "n": 230,
+        "pearson_r": 0.00858,
+        "mean_return_pct": -0.29443,
+        "up_pct": 47.826
       },
       "divergence_inflow_btc_down": {
         "n": 32,
@@ -166,15 +166,15 @@
         "up_pct": 42.308
       },
       "agreement_outflow_btc_down": {
-        "n": 81,
-        "pearson_r": -0.02689,
-        "mean_return_pct": -0.19057,
-        "up_pct": 46.914
+        "n": 82,
+        "pearson_r": 0.01803,
+        "mean_return_pct": -0.25302,
+        "up_pct": 46.341
       }
     }
   },
   "page_sha256": {
-    "recent": "145f74727318840f1b51f16cb74922b1f5b98847f5430999f47e1ac8330b63bb",
-    "history": "bc48096de0d7174b4516389fae9a64015ceb0fa1d4d23be0fc6f73320ce183e7"
+    "recent": "712566b8395d5f9c326862f03c37a0bd3156828cd5d2ff318ad3de1326a949ee",
+    "history": "82b61cb8f803f7a4703c394230a2b20125fb98c55e6fb90fb9848d687ed1fdcb"
   }
 }
