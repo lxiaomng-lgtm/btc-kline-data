@@ -1,0 +1,166 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-06",
+  "observed_at_bjt": "2026-12-06T19:49:50.028+08:00",
+  "sources": {
+    "daily": "5c9045d3516671a12994991a54786b69ced29e0f",
+    "quality": "7a5b8c205ee48660509ac9703d0290be8a723f4a",
+    "forward": "17ec03ac4db36a8e10401e8a51c01ac552e8c0a6",
+    "prior": "research/ai_loop/2026-12-04.json",
+    "hypothesis": "0a533e3ede97bf4ddb7339f38d703666994587b3",
+    "historical": "research/flow/research.json",
+    "spot": "Bitstamp independent plugin"
+  },
+  "spot": {
+    "trade": 45144.07,
+    "trade_at": "2026-12-06T19:49:48+08:00",
+    "age": 2.028,
+    "close": 45098.21,
+    "close_at": "2026-12-06T19:45:00+08:00",
+    "close_age": 290.028,
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "missing": 0,
+      "bad_intervals": 0,
+      "invalid_ohlcv": 0
+    },
+    "returns_pct": {
+      "m45": 0.4662173948,
+      "h3": 2.682650884,
+      "h24": 3.081552173
+    },
+    "range24": [
+      40782.16,
+      45353.14
+    ],
+    "crash_bars": [
+      [
+        "2026-12-05T06:45:00+08:00",
+        47327.19,
+        47344.32,
+        44000,
+        45964.65,
+        825.70482995
+      ],
+      [
+        "2026-12-05T07:00:00+08:00",
+        45945.46,
+        46056.87,
+        41666,
+        43833.51,
+        570.82211794
+      ]
+    ]
+  },
+  "market_forces": {
+    "scope": "OKX BTC-USDT-SWAP linear",
+    "event": "2026-12-06T19:47:46.337+08:00",
+    "acquired": "2026-12-06T19:47:46.420384+08:00",
+    "oi_btc": 32508.3507,
+    "contracts": 3250835.07,
+    "oi_usd": 1466594736.82,
+    "prior_btc": 37491.0771,
+    "prior_usd": 1902222269.8998117,
+    "prior_event": "2026-12-04T17:50:27.097+08:00",
+    "oi_change_pct": -13.29043278,
+    "usd_change_pct": -22.90097955,
+    "precrash_oi_change_pct": -4.71069616,
+    "price_change_same_snapshots_pct": -10.83451035,
+    "funding": {
+      "rate": -0.0000807709881871,
+      "event": "2026-12-06T19:47:17.744+08:00",
+      "kind": "indicated",
+      "period_hours": 8,
+      "settlement": "2026-12-07T00:00:00+08:00"
+    },
+    "spot_cvd": {
+      "m15": -58.07599,
+      "end": "2026-12-06T19:45:00+08:00",
+      "scope": "Binance BTCUSDT spot BTC net taker volume"
+    },
+    "okx_all_contracts_3h_imbalance": 0.020724564064193745,
+    "imbalance_end": "2026-12-06T19:40:00+08:00",
+    "missing": [
+      "aligned OI 45m/3h/24h",
+      "spot CVD 45m/3h/24h",
+      "perpetual CVD HTTP451",
+      "BTC long/short liquidations",
+      "Binance OI HTTP451",
+      "Bybit OI HTTP403"
+    ],
+    "interpretation": "Net native OI now below precrash anchor; not proof of old long clearance. Negative indicated funding and positive price rebound compatible with short covering but no synchronized OI or liquidation confirmation."
+  },
+  "etf": {
+    "session": "2026-12-04",
+    "archived_final_usd_m": -535.7,
+    "sum_verified": true,
+    "independent_farside_recheck": false
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "prior_reported_pairs": 31,
+      "new_complete_pairs": 0,
+      "reason": "receipt search returned no results; latest and prior anchors outside 165–195 minute window; no exhaustive scan or verified matured outcome"
+    }
+  ],
+  "historical": {
+    "testable": 101,
+    "adjusted_positive": 0,
+    "new_backtest": false,
+    "development": "2022–23",
+    "validation": "2024",
+    "reused": "2025+",
+    "cost_per_side": 0.0045
+  },
+  "quality": {
+    "today": [
+      8,
+      25
+    ],
+    "yesterday": [
+      9,
+      32
+    ],
+    "cumulative": [
+      92,
+      268
+    ],
+    "scheduler": [
+      9,
+      119
+    ],
+    "spot_cvd_coverage": 97.46835443,
+    "okx_taker_coverage": 99.57805907,
+    "heartbeat": "2026-12-01T07:57:05+08:00"
+  },
+  "forward": {
+    "receipts": 116,
+    "eligible": 34,
+    "development_3h": 4,
+    "development_6h": 4,
+    "validation": 0,
+    "forward": 0
+  },
+  "shadow": {
+    "slot": "2026-12-06T19:15:00+08:00",
+    "active_nav": 10000,
+    "hold_nav": 9740.040206230287,
+    "cash_nav": 10000,
+    "active_fills": 0
+  },
+  "hypotheses": [],
+  "limitations": [
+    "No full receipt enumeration; no new hypothesis frozen",
+    "Dec5 file 404; no backfill",
+    "No synchronized five-factor panel or independent liquidation verification"
+  ],
+  "next_steps": [
+    "screen archived receipt pairs with availability timestamps",
+    "compare falling-price native OI states with matched price-only baseline after adequate data",
+    "no strategy promotion"
+  ],
+  "no_strategy_changes": true
+}
