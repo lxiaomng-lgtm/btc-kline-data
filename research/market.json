@@ -1,8 +1,8 @@
 {
-  "observed_at_utc": "2026-12-08T07:16:49+00:00",
+  "observed_at_utc": "2026-12-09T06:06:48+00:00",
   "coverage_utc": {
-    "from": "2026-09-09T00:00:00+00:00",
-    "through": "2026-12-08T07:00:00+00:00"
+    "from": "2026-09-10T00:00:00+00:00",
+    "through": "2026-12-09T06:00:00+00:00"
   },
   "definitions": {
     "oi": "Binance USD-M BTCUSDT, hourly snapshots in BTC and USDT",
@@ -14,122 +14,124 @@
   "coverage": {
     "futures_delta_btc": {
       "n": 2136,
-      "missing": 31,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-06T23:00:00+00:00"
+      "missing": 30,
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-07T23:00:00+00:00"
     },
     "futures_volume_btc": {
       "n": 2136,
-      "missing": 31,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-06T23:00:00+00:00"
+      "missing": 30,
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-07T23:00:00+00:00"
     },
     "cvd_segment_btc": {
       "n": 2136,
-      "missing": 31,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-06T23:00:00+00:00"
+      "missing": 30,
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-07T23:00:00+00:00"
     },
     "oi_btc": {
-      "n": 2159,
-      "missing": 8,
-      "first": "2026-09-09T00:00:00+00:00",
+      "n": 2135,
+      "missing": 31,
+      "first": "2026-09-10T00:00:00+00:00",
       "last": "2026-12-07T23:00:00+00:00"
     },
     "oi_usdt": {
-      "n": 2159,
-      "missing": 8,
-      "first": "2026-09-09T00:00:00+00:00",
+      "n": 2135,
+      "missing": 31,
+      "first": "2026-09-10T00:00:00+00:00",
       "last": "2026-12-07T23:00:00+00:00"
     },
     "spot_binance_close_usdt": {
-      "n": 2167,
+      "n": 2166,
       "missing": 0,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-08T06:00:00+00:00"
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-09T05:00:00+00:00"
     },
     "coinbase_close_usd": {
-      "n": 2167,
+      "n": 2166,
       "missing": 0,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-08T06:00:00+00:00"
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-09T05:00:00+00:00"
     },
     "bitstamp_close_usd": {
-      "n": 2167,
+      "n": 2166,
       "missing": 0,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-08T06:00:00+00:00"
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-09T05:00:00+00:00"
     },
     "coinbase_vs_binance_bps": {
-      "n": 2167,
+      "n": 2166,
       "missing": 0,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-08T06:00:00+00:00"
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-09T05:00:00+00:00"
     },
     "coinbase_vs_bitstamp_bps": {
-      "n": 2167,
+      "n": 2166,
       "missing": 0,
-      "first": "2026-09-09T00:00:00+00:00",
-      "last": "2026-12-08T06:00:00+00:00"
+      "first": "2026-09-10T00:00:00+00:00",
+      "last": "2026-12-09T05:00:00+00:00"
     }
   },
-  "funding_events_last_90_days": 249,
+  "funding_events_last_90_days": 246,
   "okx_funding_events_last_90_days": 271,
-  "liquidation_hours_verified": 30,
-  "liquidation_trades_flagged": 2265,
+  "liquidation_hours_verified": 32,
+  "liquidation_trades_flagged": 2268,
   "next_hour_price_study": {
     "futures_delta_btc": {
       "n": 2136,
-      "pearson_r": 0.05433,
-      "mean_return_pct": -0.02203,
-      "up_pct": 47.472
+      "pearson_r": 0.04781,
+      "mean_return_pct": -0.02084,
+      "up_pct": 47.566
     },
     "oi_btc": {
-      "n": 2158,
-      "pearson_r": 0.03689,
-      "mean_return_pct": -0.0211,
-      "up_pct": 47.498
+      "n": 2134,
+      "pearson_r": 0.03656,
+      "mean_return_pct": -0.021,
+      "up_pct": 47.563
     },
     "coinbase_vs_binance_bps": {
-      "n": 2166,
-      "pearson_r": 0.01613,
-      "mean_return_pct": -0.02022,
-      "up_pct": 47.553
+      "n": 2165,
+      "pearson_r": 0.01459,
+      "mean_return_pct": -0.01994,
+      "up_pct": 47.76
     },
     "coinbase_vs_bitstamp_bps": {
-      "n": 2166,
-      "pearson_r": 0.01479,
-      "mean_return_pct": -0.02022,
-      "up_pct": 47.553
+      "n": 2165,
+      "pearson_r": 0.01057,
+      "mean_return_pct": -0.01994,
+      "up_pct": 47.76
     },
     "funding_rate": {
-      "n": 249,
-      "pearson_r": 0.08291,
-      "mean_return_pct": -0.03362,
-      "up_pct": 43.373
+      "n": 246,
+      "pearson_r": 0.0942,
+      "mean_return_pct": -0.03073,
+      "up_pct": 43.496
     },
     "okx_funding_rate": {
       "n": 271,
-      "pearson_r": 0.0858,
-      "mean_return_pct": -0.07196,
-      "up_pct": 42.066
+      "pearson_r": 0.07611,
+      "mean_return_pct": -0.06337,
+      "up_pct": 42.435
     },
     "liquidation_sample": {
-      "n": 30,
-      "pearson_r": -0.20817,
-      "mean_return_pct": 0.08459,
-      "up_pct": 40.0
+      "n": 32,
+      "pearson_r": -0.20587,
+      "mean_return_pct": 0.07452,
+      "up_pct": 40.625
     }
   },
   "research_caveat": "Descriptive only. first_observed_utc records when the row was first stored, and may precede later field backfills. Historical file arrival times are unknown and Deribit may delay public liquidation flags. These inputs were not used in simulated signals.",
   "source_error_counts": {
+    "oi": 1,
     "futures": 1,
     "funding_api": 1,
     "oi_api": 1,
     "futures_api": 1
   },
   "source_error_examples": {
-    "('futures', 1796601600)": "HTTP Error 404: Not Found",
+    "('oi', 1796688000)": "HTTP Error 404: Not Found",
+    "('futures', 1796688000)": "HTTP Error 404: Not Found",
     "('funding_api', 0)": "HTTP Error 451: ",
     "('oi_api', 0)": "HTTP Error 451: ",
     "('futures_api', 0)": "HTTP Error 451: "
