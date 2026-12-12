@@ -1,0 +1,104 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-12",
+  "observed_at_bjt": "2026-12-12T19:33:42.806+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/daily/2026-12-12.json",
+    "research/ops/forward_progress.json",
+    "research/ai_loop/2026-11-27.json",
+    "research/ai_loop/2026-12-06.json",
+    "Bitstamp independent 192 closed candles"
+  ],
+  "spot": {
+    "trade": 47711.89,
+    "trade_age_seconds": 22.806,
+    "close": 47706.72,
+    "closed_at": "2026-12-12T19:30:00+08:00",
+    "returns_pct": {
+      "45m": 0.20329792545,
+      "3h": 0.44298168784,
+      "6h": 0.30100780955,
+      "24h": 1.67494941478
+    },
+    "validation": {
+      "count": 192,
+      "missing": 0,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "invalid": 0
+    }
+  },
+  "market_forces": {
+    "snapshot": "2026-12-12T18:40:08+08:00",
+    "okx_oi_btc": 32321.7212,
+    "contracts": 3232172.12,
+    "usd": 1539826191,
+    "prior_reported_btc": 30656.75,
+    "change_pct": 5.431010136429992,
+    "prior_reported_usd": 1418100000,
+    "funding_indicated_pct": -0.0031938569167,
+    "settlement": "2026-12-13T00:00:00+08:00",
+    "spot_cvd_15m_btc": 1.99578,
+    "okx_contract_3h_imbalance_pct": -1.8536365295,
+    "perpetual_cvd": null,
+    "liquidation_long": null,
+    "liquidation_short": null,
+    "interpretation": "Net contract expansion with negative indicated funding; short buildup compatible but not established; no synchronized OI changes or liquidation evidence."
+  },
+  "etf": {
+    "session": "2026-12-10",
+    "total_usd_m": -40.8,
+    "internal_sum": -40.8,
+    "independent_recheck": false
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "prior_reported_pairs": 31,
+      "new_verified_triggers": 0,
+      "exhaustive_scan": false
+    }
+  ],
+  "hypotheses": [],
+  "descriptive_test": {
+    "window": "2026-12-11 19:30 to 2026-12-12 19:30 BJT",
+    "entry_close": 46920.82,
+    "exit_close": 47706.72,
+    "gross_pct": 1.67494941478,
+    "net_proxy_pct": 0.76397607204,
+    "formal_prediction": false,
+    "reason": "seen sample, close proxy not executable bid/ask, no frozen trigger"
+  },
+  "quality": {
+    "valid": 3,
+    "expected": 24,
+    "cumulative_valid": 133,
+    "cumulative_expected": 460,
+    "scheduler_receipts": 4,
+    "scheduler_expected": 112,
+    "spot_cvd_coverage_pct": 78.378378,
+    "perp_cvd_coverage_pct": 0
+  },
+  "forward": {
+    "receipts": 152,
+    "eligible": 38,
+    "development_3h": 4,
+    "development_6h": 4,
+    "validation": 0,
+    "forward": 0
+  },
+  "shadow": {
+    "active_nav": 10000,
+    "active_fills": 0,
+    "hold_nav": 9781.1427372
+  },
+  "limitations": [
+    "No exhaustive receipt scan or all prior files re-read; historical models not rerun; no independent ETF or liquidation verification; cross-day OI snapshots not exact 24h; no synchronized flow windows; prior daily record Dec 11 absent."
+  ],
+  "next_steps": [
+    "Prioritize actual receipt pairing and coverage; no new hypothesis until sufficient evidence."
+  ],
+  "no_strategy_changes": true
+}
