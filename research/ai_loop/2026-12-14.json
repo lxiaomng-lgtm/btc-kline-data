@@ -1,0 +1,296 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-14",
+  "observed_at_bjt": "2026-12-14T19:34:16.710+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-12-14.json",
+    "research/ai_loop/2026-11-27.json",
+    "research/ai_loop/2026-12-12.json",
+    "Bitstamp independent candles"
+  ],
+  "spot": {
+    "trade": 46847.67,
+    "trade_age_seconds": 5.71,
+    "closed_at": "2026-12-14T19:30:00+08:00",
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "missing": 0,
+      "bad_intervals": 0,
+      "invalid_ohlcv": 0
+    },
+    "returns": {
+      "45m": {
+        "start": 46915.29,
+        "end": 46872.3,
+        "gross": -0.09163323939807011,
+        "net": -0.9867785958487474
+      },
+      "3h": {
+        "start": 47077.12,
+        "end": 46872.3,
+        "gross": -0.43507334348404925,
+        "net": -1.3271415921372487
+      },
+      "6h": {
+        "start": 47287.94,
+        "end": 46872.3,
+        "gross": -0.8789556068629745,
+        "net": -1.7670468197607425
+      },
+      "48h": {
+        "start": 47706.72,
+        "end": 46872.3,
+        "gross": -1.7490617673988074,
+        "net": -2.6293571218066747
+      }
+    }
+  },
+  "market_forces": {
+    "snapshot": "2026-12-14T17:55:47.074237+08:00",
+    "oi": {
+      "event_at": "2026-12-14T17:55:46.717000+08:00",
+      "acquired_at": "2026-12-14T17:55:46.778966+08:00",
+      "requested_at": "2026-12-14T17:55:46.611389+08:00",
+      "source_published_at": null,
+      "age_seconds": 0.062,
+      "max_age_seconds": 120,
+      "status": "valid",
+      "endpoint": "https://www.okx.com/api/v5/public/open-interest",
+      "parameters": {
+        "instType": "SWAP",
+        "instId": "BTC-USDT-SWAP"
+      },
+      "value": {
+        "instrument": "BTC-USDT-SWAP",
+        "contracts": 3260519.290000012,
+        "btc": 32605.19290000012,
+        "usd": 1526734897.0232155
+      },
+      "valid_until_bjt": "2026-12-14T17:57:46.717000+08:00"
+    },
+    "funding": {
+      "event_at": "2026-12-14T17:55:06.681000+08:00",
+      "acquired_at": "2026-12-14T17:55:46.778561+08:00",
+      "requested_at": "2026-12-14T17:55:46.613424+08:00",
+      "source_published_at": null,
+      "age_seconds": 40.098,
+      "max_age_seconds": 300,
+      "status": "valid",
+      "endpoint": "https://www.okx.com/api/v5/public/funding-rate",
+      "parameters": {
+        "instId": "BTC-USDT-SWAP"
+      },
+      "value": {
+        "instrument": "BTC-USDT-SWAP",
+        "rate": 0.0000124210348735,
+        "funding_event_at": "2026-12-15T00:00:00+08:00",
+        "next_funding_at": "2026-12-15T08:00:00+08:00",
+        "kind": "live indicated rate; separate from settled funding"
+      },
+      "valid_until_bjt": "2026-12-14T18:00:06.681000+08:00"
+    },
+    "spot_cvd": {
+      "event_at": "2026-12-14T17:45:00+08:00",
+      "acquired_at": "2026-12-14T17:55:47.073034+08:00",
+      "requested_at": "2026-12-14T17:55:46.604077+08:00",
+      "source_published_at": null,
+      "age_seconds": 647.073,
+      "max_age_seconds": 1100,
+      "status": "valid",
+      "endpoint": "https://data-api.binance.vision/api/v3/klines",
+      "parameters": {
+        "symbol": "BTCUSDT",
+        "interval": "15m",
+        "limit": 16
+      },
+      "value": {
+        "period_seconds": 900,
+        "unit": "BTC",
+        "increment": -7.5485299999999995
+      },
+      "valid_until_bjt": "2026-12-14T18:03:20+08:00"
+    },
+    "contract_imbalance": {
+      "event_at": "2026-12-14T17:50:00+08:00",
+      "acquired_at": "2026-12-14T17:55:46.784015+08:00",
+      "requested_at": "2026-12-14T17:55:46.615387+08:00",
+      "source_published_at": null,
+      "age_seconds": 346.784,
+      "max_age_seconds": 1200,
+      "status": "valid",
+      "endpoint": "https://www.okx.com/api/v5/rubik/stat/taker-volume",
+      "parameters": {
+        "ccy": "BTC",
+        "instType": "CONTRACTS",
+        "period": "5m"
+      },
+      "value": {
+        "timestamp_qualification": "OKX reported bucket timestamp; conservatively wait one bucket",
+        "market_scope": "BTC all OKX futures/swaps, not Binance BTCUSDT or exact BTC-USDT-SWAP",
+        "unit": "OKX native volume units (not verified as BTC); use dimensionless imbalance",
+        "period_seconds": 300,
+        "latest_increment": 1005794.2093000002,
+        "imbalance_3h": -0.043694137503616635
+      },
+      "valid_until_bjt": "2026-12-14T18:10:00+08:00"
+    },
+    "perpetual_cvd": null,
+    "liquidation_long": null,
+    "liquidation_short": null,
+    "prior_reported_oi_btc": 32798.78,
+    "oi_change_pct": -0.5902265267180073,
+    "interpretation": "Cross-day OI slightly lower, funding turns positive, spot delta negative and contract imbalance more negative; not synchronized, no causal or leading claim."
+  },
+  "etf": {
+    "status": "FINAL",
+    "us_session": "2026-12-11",
+    "observed_at": "2026-12-14T09:41:05.937013+00:00",
+    "observation_age_seconds": 881.6448407173157,
+    "total_usd_m": -197.2,
+    "source_last_session_listed": "2026-12-11",
+    "freshness": "recent_observation",
+    "funds_usd_m": {
+      "IBIT": -75.8,
+      "FBTC": -121.4,
+      "BITB": 0,
+      "ARKB": 0,
+      "BTCO": 0,
+      "EZBC": 0,
+      "BRRR": 0,
+      "HODL": 0,
+      "BTCW": 0,
+      "MSBT": 0,
+      "GBTC": 0,
+      "BTC": 0
+    },
+    "sources": {
+      "recent": "https://farside.co.uk/btc/",
+      "history": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+    }
+  },
+  "descriptive_test": {
+    "start": 47706.72,
+    "end": 46872.3,
+    "gross": -1.7490617673988074,
+    "net": -2.6293571218066747,
+    "start_at": "2026-12-12T19:30:00+08:00",
+    "end_at": "2026-12-14T19:30:00+08:00",
+    "formal_prediction": false,
+    "limitations": "seen event, close proxy, no frozen entry or exit"
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "exhaustive_scan": false,
+      "new_verified_triggers": 0
+    }
+  ],
+  "hypotheses": [],
+  "quality": {
+    "today": {
+      "expected": 23,
+      "valid": 3,
+      "missing_at": [
+        "2026-12-14T00:30:00+08:00",
+        "2026-12-14T01:15:00+08:00",
+        "2026-12-14T02:00:00+08:00",
+        "2026-12-14T02:45:00+08:00",
+        "2026-12-14T03:30:00+08:00",
+        "2026-12-14T04:15:00+08:00",
+        "2026-12-14T05:00:00+08:00",
+        "2026-12-14T06:30:00+08:00",
+        "2026-12-14T07:15:00+08:00",
+        "2026-12-14T08:45:00+08:00",
+        "2026-12-14T09:30:00+08:00",
+        "2026-12-14T10:15:00+08:00",
+        "2026-12-14T11:00:00+08:00",
+        "2026-12-14T11:45:00+08:00",
+        "2026-12-14T12:30:00+08:00",
+        "2026-12-14T13:15:00+08:00",
+        "2026-12-14T14:45:00+08:00",
+        "2026-12-14T15:30:00+08:00",
+        "2026-12-14T16:15:00+08:00",
+        "2026-12-14T17:00:00+08:00"
+      ],
+      "coverage_pct": 13.043478260869565
+    },
+    "last30d": {
+      "eligible_30_complete_days": false,
+      "expected": 524,
+      "valid": 143,
+      "coverage_pct": 27.290076335877863,
+      "accepted": false
+    },
+    "scheduler": {
+      "expected_by_clock": 108,
+      "receipts": 5,
+      "event_receipts": {
+        "workflow_run": 2,
+        "schedule": 2,
+        "workflow_dispatch": 1
+      },
+      "github_run_api": {
+        "events": {
+          "schedule": 2,
+          "workflow_run": 2,
+          "workflow_dispatch": 1
+        },
+        "run_status": {
+          "in_progress": 1,
+          "success": 4
+        },
+        "queue_wait_seconds": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "api_total": 5,
+        "truncated": false
+      }
+    }
+  },
+  "forward": {
+    "protocol": "btc-flow-forward-2026-11-27-v1",
+    "protocol_sha256": "d1e804a60fb945287833e60a8fa61bc628dbc0c5622d81e52960049929fa8fed",
+    "receipts": 162,
+    "eligible_feature_sets": 39,
+    "comparisons": {
+      "3h": {
+        "completed_independent_samples": {
+          "development": 4,
+          "validation": 0,
+          "forward": 0
+        },
+        "status": "waiting_for_development_and_validation"
+      },
+      "6h": {
+        "completed_independent_samples": {
+          "development": 4,
+          "validation": 0,
+          "forward": 0
+        },
+        "status": "waiting_for_development_and_validation"
+      }
+    },
+    "status": "accumulating_no_strategy_promotion",
+    "minimum_per_phase": 100,
+    "calendar": {
+      "development_start": "2026-11-27T19:03:51.725255+08:00",
+      "validation_start": "2027-01-26T19:03:51.725255+08:00",
+      "forward_start": "2027-02-25T19:03:51.725255+08:00"
+    }
+  },
+  "limitations": [
+    "No exhaustive receipt pairing or full prior directory audit; Dec 13 record absent; no independent liquidation or ETF check; no synchronized OI/CVD windows; no new backtest; 24h return not extracted."
+  ],
+  "next_steps": [
+    "Prioritize receipt pairing and matched windows; no strategy promotion"
+  ],
+  "no_strategy_changes": true
+}
