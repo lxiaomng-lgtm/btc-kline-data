@@ -1,0 +1,190 @@
+BTC 两次集中下跌｜数据来源与质量校验
+生成于 2026-12-15 09:02:03 北京时间 UTC+8。下表标为 raw 的数值保留源时间。窗口不包含 09:00 开盘的 K 线。
+2026-12-05 05:00—09:00 对应 UTC 12-04 21:00 至 12-05 01:00，起点 1796418000000 ms。
+2026-12-15 05:00—09:00 对应 UTC 12-14 21:00 至 12-15 01:00，起点 1797282000000 ms。
+CSV 为 UTF-8 带 BOM，按记录纵向排列。05 日 3381 行，15 日 1613 行，不含表头。source_record 是源字段值的 JSON 重排或图示文字，并非逐字节网络包。用标准 CSV 解析器处理带换行的引号字段。空白表示无值或不适用，未插值。原始毫秒列请按文本导入。
+
+一　原始字段与时间
+bs 为 Bitstamp BTC/USD，coin 为 Coinbase BTC-USD。两者原始秒时间戳。s、p 为 Binance BTCUSDT 现货及 USDⓈ-M 永续，原始毫秒。末尾 5 或 15 是日期。K 线以开盘标时。15 日分钟线及持仓在 09:00 后补读，排除未完成柱和越界柱。
+Binance 交易所主动买入量取返回数组第 10 项，主动卖出量为总量减主动买入，净差为买减卖。以 05:00 开盘前为零点，分别累计 BTC。CoinGlass 取本根 Delta，单独按 06:30—07:30 左闭右开累计美元，避开随视野改变的显示累计值。未对未显示的分所补零。图示万、亿只还原数量级。
+bo 币安线性为 BTC 和 USDT。bi 币安币本位永续为张数和 BTC 折值。yo、yi 分别取 Bybit 线性 BTC 及反向 USD 面值的 singleOpenInterest，双边 openInterest 保留在原记录。以上在 05:00 到 09:00 每 5 分钟一个时点，共 49 个。不得把反向折值当原生币数。
+ok 是 OKX BTC-USDT-SWAP 持仓，依次为合约张、BTC、USD。ot 是相同合约主动成交张数。os 是 OKX BTC 现货主动成交，保留 API 原量，未与 BTC 和 USD 合并。q 表示 15 分钟，h 表示小时。OKX 12 月 5 日的 5 分钟持仓和合约成交返回空数组，5 分钟现货返回时间范围错误。故分别取 15 分钟和小时。缺少小时内更细现货成交，不可作分钟因果判断。
+OKX 源 ts 毫秒原样保留。名义 USD / 币数的隐含价与同柱末价格更相符，按 ts 加一周期对齐 OI。这是时点推断。按源标签保留成交量。币安和 Bybit 的 OI 直接按所报时间。不同交易所入库和时钟仍有偏差。
+CoinGlass 计价单位不等于保证金币种。oi、usd、oi5btc、oi5usd、hl 为全网或 Hyperliquid 折合持仓。此时 oi_primary 是图示总量，oi_value_or_display_delta 是图示变化量。交易所记录中后者是金额或折币数。价格页的单所汇总覆盖多类合约，不能直接与单一永续相减。hl 在 5 日为小时柱，15 日为分钟样本。全网 OI 图按起止区间中的起点标记，分析水平值按柱末，变化按该区间计入。
+实际资金费率 bf、yf、of 为 Binance、Bybit、OKX 结算历史，OKX 取 realizedRate。CSV 为小数比例，Excel 显示为百分比。Binance 5 日实际原毫秒比整点晚 3 ms。CoinGlass 5 日历史图未确认权重，15 日为持仓加权图。非实际结算的图示作为独立样本。
+liq 是全市场 BTC 专属 15 分钟柱，方向按表头从空、多转换成多、空。单所小计与图示总额可能因舍入和未展示场所不一致，不以小计替换总额。实时滚动数字未计入。Deribit 逐笔来源 D日期_距05时分钟，周期 0 表示事件，标记金额在 source_record.amount。仅取 has_more=false 且有成交的窗口，按 trade_id 去重，详见工作簿。严禁与全网清算相加。
+旧档 G5 的读取时间属于本次回读，原始网页首次抓取秒数不详。CG 样本每行记录本次查看时间，旧图原始时间为可见的分钟标签，未伪造 Unix 时间。未另取页面截图。原始记录含用于核对的提示框文本。
+
+二　检查结果（制表符分隔）
+日序	检查项目	实测	应有	结果	说明
+5	Bitstamp 15 分钟价差异常	0	0	通过	16 根独立周期复核
+5	Bitstamp 15 分钟量差异常	0	0	通过	最大绝对差 0 BTC
+5	s 分钟柱	240	240	通过	
+5	p 分钟柱	240	240	通过	
+5	bs 分钟柱	240	240	通过	
+5	coin 分钟柱	240	240	通过	
+5	bo 五分钟快照	49	49	通过	含 09:00 边界
+5	yo 五分钟快照	49	49	通过	含 09:00 边界
+5	bi 五分钟快照	49	49	通过	含 09:00 边界
+5	yi 五分钟快照	49	49	通过	含 09:00 边界
+5	ok 有效柱	16	16	通过	
+5	ot 有效柱	16	16	通过	
+5	os 有效柱	4	4	通过	
+5	oi 重点窗口 60 分钟	60	60	通过	
+5	cv 重点窗口 60 分钟	60	60	通过	
+5	BTC 清算已结束柱	16	16	通过	
+5	资金费率实际结算	3	3	通过	
+5	交易所重复时间	0	0	通过	
+5	交易所价格、量、时间异常	0	0	通过	
+5	OKX 张数与币数不符	0	0	通过	BTC-USDT-SWAP
+5	CSV 列数异常	0	0	通过	
+5	图示永续收盘价差大于 0.11	3	0	核查	74 个对照点，保留差异 08:45 08:55 08:59
+5	历史对齐与提示框差异行	0	0	通过	
+5	Binance 小时 OI 与净差不符	0	0	通过	4 个小时
+15	Bitstamp 15 分钟价差异常	0	0	通过	16 根独立周期复核
+15	Bitstamp 15 分钟量差异常	0	0	通过	最大绝对差 0 BTC
+15	s 分钟柱	240	240	通过	
+15	p 分钟柱	240	240	通过	
+15	bs 分钟柱	240	240	通过	
+15	coin 分钟柱	240	240	通过	
+15	bo 五分钟快照	49	49	通过	含 09:00 边界
+15	yo 五分钟快照	49	49	通过	含 09:00 边界
+15	bi 五分钟快照	49	49	通过	含 09:00 边界
+15	yi 五分钟快照	49	49	通过	含 09:00 边界
+15	ok 有效柱	48	48	通过	
+15	ot 有效柱	48	48	通过	
+15	os 有效柱	48	48	通过	
+15	oi 重点窗口 60 分钟	60	60	通过	
+15	cv 重点窗口 60 分钟	60	60	通过	
+15	BTC 清算已结束柱	16	16	通过	
+15	资金费率实际结算	3	3	通过	
+15	交易所重复时间	0	0	通过	
+15	交易所价格、量、时间异常	0	0	通过	
+15	OKX 张数与币数不符	0	0	通过	BTC-USDT-SWAP
+15	CSV 列数异常	0	0	通过	
+15	图示永续收盘价差大于 0.11	0	0	通过	71 个对照点，保留差异 
+
+日期	图示序列	分钟	窗口实有	窗口应有	重点实有	重点应有	限制
+12 月 5 日	全网折合 BTC 持仓	1	80	240	60	60	图示采样，缺点留空
+12 月 5 日	全网美元持仓	1	19	240	17	60	图示采样，缺点留空
+12 月 5 日	Hyperliquid 折合持仓	60	4	4	1	1	非交易所原生数量
+12 月 5 日	四所现货及四所永续差	1	74	240	60	60	各四所样本，不覆盖全市场
+12 月 5 日	资金费率图示	1	24	240	16	60	图示采样，缺点留空
+12 月 5 日	BTC 多空清算	15	16	16	4	4	只取 BTC，按整柱统计
+12 月 15 日	全网折合 BTC 持仓	1	80	240	60	60	图示采样，缺点留空
+12 月 15 日	全网美元持仓	1	69	240	60	60	图示采样，缺点留空
+12 月 15 日	Hyperliquid 折合持仓	1	29	240	21	60	非交易所原生数量
+12 月 15 日	四所现货及四所永续差	1	71	240	60	60	各四所样本，不覆盖全市场
+12 月 15 日	资金费率图示	1	30	240	23	60	图示采样，缺点留空
+12 月 15 日	BTC 多空清算	15	16	16	4	4	只取 BTC，按整柱统计
+
+开始北京时间	结束北京时间	成交笔数	带标记笔数	标记总额 USD	单笔最大 USD	来源
+2026-12-05 06:39:00	2026-12-05 06:41:00	3051	151	365770	33900	D5_99
+2026-12-05 06:44:00	2026-12-05 06:45:00	707	8	10850	5840	D5_104
+2026-12-05 06:45:00	2026-12-05 06:46:00	2025	110	902700	240040	D5_105
+2026-12-05 07:05:00	2026-12-05 07:07:00	4917	90	317030	17650	D5_125
+2026-12-05 07:07:00	2026-12-05 07:08:00	4457	444	4333120	195150	D5_127
+2026-12-05 07:08:00	2026-12-05 07:10:00	5824	1145	11569390	101870	D5_128
+2026-12-15 06:29:00	2026-12-15 06:32:00	760	0	0		D15_89
+2026-12-15 06:32:00	2026-12-15 06:35:00	3783	8	29180	8280	D15_92
+2026-12-15 06:45:00	2026-12-15 06:50:00	2679	7	15000	5000	D15_105
+
+交易所返回核对。重复的 CoinGlass 采样 101 次，按日期、柱起点、序列保留最后一次。稳定字段冲突 0 次。滚动 CVD 显示起点变化不参加比较。已剔除未结束的清算柱观测。
+来源 日期 周期分钟 原返回行 采用行 重复 异常 剔除 起始偏移 末条偏移
+yo5	5	5	49	49	0	0	0	0	240
+bo5	5	5	49	49	0	0	0	0	240
+bs5	5	1	240	240	0	0	0	0	239
+p5	5	1	240	240	0	0	0	0	239
+s5	5	1	240	240	0	0	0	0	239
+yi5	5	5	49	49	0	0	0	0	240
+ok5	5	5	0	0	0	0	0		
+yf	5	480	50	1	0	0	49	180	180
+bf	5	480	31	1	0	0	30	180	180
+of	5	480	50	1	0	0	49	180	180
+ot5	5	5	0	0	0	0	0		
+bi5	5	5	49	49	0	0	0	0	240
+coin5	5	1	241	240	0	0	1	0	239
+otq5	5	15	16	16	0	0	0	0	225
+os5	5	5	0	0	0	0	0		
+okq5	5	15	16	16	0	0	0	0	225
+osh5	5	60	5	4	0	0	1	0	180
+yo15	15	5	49	49	0	0	0	0	240
+bo15	15	5	49	49	0	0	0	0	240
+bs15	15	1	240	240	0	0	0	0	239
+p15	15	1	240	240	0	0	0	0	239
+s15	15	1	240	240	0	0	0	0	239
+yi15	15	5	49	49	0	0	0	0	240
+ok15	15	5	48	48	0	0	0	0	235
+yf	15	480	50	1	0	0	49	180	180
+bf	15	480	31	1	0	0	30	180	180
+of	15	480	50	1	0	0	49	180	180
+ot15	15	5	48	48	0	0	0	0	235
+coin15	15	1	241	240	0	0	1	0	239
+bi15	15	5	49	49	0	0	0	0	240
+os15	15	5	48	48	0	0	0	0	235
+12 月 15 日 08:45 清算柱在 09:00:46 页面刷新后再次核对。CoinGlass 仍可能事后修订。
+币安永续旧提示框 12 月 5 日 08:45、08:55、08:59 收盘分别为 44370.3、44515.9、43986.0，交易所为 44379.3、44515.7、43989.7。两者有差异，价格以交易所为准，未改写旧提示。重点区间另行核对。
+
+三　可复查入口和读取时间
+G5	2026-12-15 08:38:53	https://github.com/lxiaomng-lgtm/btc-kline-data/blob/741e3af679ebb4945856de4638caf9e03614a5f7/research/event_studies/2026-12-05/raw_observations.csv
+yo5	2026-12-15 08:36:23	https://api.bybit.com/v5/market/open-interest?category=linear&symbol=BTCUSDT&intervalTime=5min&startTime=1796418000000&endTime=1796432400000&limit=50
+bo5	2026-12-15 08:36:24	https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&startTime=1796418000000&endTime=1796432400000&limit=50
+bs5	2026-12-15 08:36:51	https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=240&start=1796418000&end=1796432399&exclude_current_candle=true
+p5	2026-12-15 08:36:57	https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796418000000&endTime=1796432399999&limit=240
+s5	2026-12-15 08:37:01	https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1796418000000&endTime=1796432399999&limit=240
+yi5	2026-12-15 08:37:31	https://api.bybit.com/v5/market/open-interest?category=inverse&symbol=BTCUSD&intervalTime=5min&startTime=1796418000000&endTime=1796432400000&limit=50
+ok5	2026-12-15 08:37:39	https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=5m&begin=1796418000000&end=1796432400000&limit=50
+yf	2026-12-15 08:37:44	https://api.bybit.com/v5/market/funding/history?category=linear&symbol=BTCUSDT&limit=50
+bf	2026-12-15 08:37:44	https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1796418000000&limit=50
+of	2026-12-15 08:37:44	https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=50
+ot5	2026-12-15 08:42:04	https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=5m&begin=1796417999999&end=1796432400000&limit=50
+okh5	2026-12-15 08:42:04	https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=1H&begin=1796417999999&end=1796432400000&limit=50
+bi5	2026-12-15 08:42:16	https://dapi.binance.com/futures/data/openInterestHist?pair=BTCUSD&contractType=PERPETUAL&period=5m&startTime=1796418000000&endTime=1796432400000&limit=50
+coin5	2026-12-15 08:42:16	https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-04T21:00:00.000Z&end=2026-12-05T01:00:00.000Z
+otq5	2026-12-15 08:45:14	https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=15m&begin=1796417999999&end=1796432400000&limit=50
+os5	2026-12-15 08:45:14	https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=BTC&instType=SPOT&period=5m&begin=1796417999999&end=1796432400000
+okq5	2026-12-15 08:45:14	https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=15m&begin=1796417999999&end=1796432400000&limit=50
+osh5	2026-12-15 08:45:18	https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=BTC&instType=SPOT&period=1H&begin=1796417999999&end=1796432400000
+oth5	2026-12-15 08:45:18	https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=1H&begin=1796417999999&end=1796432400000&limit=50
+CG_hl	2026-12-15 08:52:34	https://www.coinglass.com/zh/open-interest/BTC
+yo15	2026-12-15 09:00:58	https://api.bybit.com/v5/market/open-interest?category=linear&symbol=BTCUSDT&intervalTime=5min&startTime=1797282000000&endTime=1797296400000&limit=50
+bo15	2026-12-15 09:00:51	https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&startTime=1797282000000&endTime=1797296400000&limit=50
+bs15	2026-12-15 09:00:44	https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=240&start=1797282000&end=1797296399&exclude_current_candle=true
+p15	2026-12-15 09:00:45	https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1797282000000&endTime=1797296399999&limit=240
+s15	2026-12-15 09:00:42	https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1797282000000&endTime=1797296399999&limit=240
+yi15	2026-12-15 09:00:58	https://api.bybit.com/v5/market/open-interest?category=inverse&symbol=BTCUSD&intervalTime=5min&startTime=1797282000000&endTime=1797296400000&limit=50
+ok15	2026-12-15 09:01:15	https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=5m&begin=1797281999999&end=1797296400000&limit=50
+ot15	2026-12-15 09:01:15	https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=5m&begin=1797281999999&end=1797296400000&limit=50
+coin15	2026-12-15 09:00:45	https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-14T21:00:00.000Z&end=2026-12-15T01:00:00.000Z
+bi15	2026-12-15 09:01:02	https://dapi.binance.com/futures/data/openInterestHist?pair=BTCUSD&contractType=PERPETUAL&period=5m&startTime=1797282000000&endTime=1797296400000&limit=50
+os15	2026-12-15 09:01:15	https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=BTC&instType=SPOT&period=5m&begin=1797281999999&end=1797296400000
+CG_liq	2026-12-15 08:45:33	https://www.coinglass.com/zh/liquidations
+CG_oi	2026-12-15 08:39:12	https://www.coinglass.com/zh/open-interest/BTC
+CG_usd	2026-12-15 08:48:31	https://www.coinglass.com/zh/open-interest/BTC
+CG_rate	2026-12-15 08:48:31	https://www.coinglass.com/zh/FundingRate
+CG_cv	2026-12-15 08:40:54	https://www.coinglass.com/zh/cvd/BTC
+D5_99	2026-12-15 08:54:56	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1796423940000&end_timestamp=1796424059999&count=10000&sorting=asc
+D5_104	2026-12-15 08:54:55	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1796424240000&end_timestamp=1796424299999&count=10000&sorting=asc
+D5_105	2026-12-15 08:54:08	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1796424300000&end_timestamp=1796424359999&count=10000&sorting=asc
+D5_125	2026-12-15 08:54:56	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1796425500000&end_timestamp=1796425619999&count=10000&sorting=asc
+D5_127	2026-12-15 08:54:08	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1796425620000&end_timestamp=1796425679999&count=10000&sorting=asc
+D5_128	2026-12-15 08:54:56	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1796425680000&end_timestamp=1796425799999&count=10000&sorting=asc
+D15_89	2026-12-15 08:54:56	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1797287340000&end_timestamp=1797287519999&count=10000&sorting=asc
+D15_92	2026-12-15 08:54:08	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1797287520000&end_timestamp=1797287699999&count=10000&sorting=asc
+D15_105	2026-12-15 08:54:06	https://history.deribit.com/api/v2/public/get_last_trades_by_instrument_and_time?instrument_name=BTC-PERPETUAL&start_timestamp=1797288300000&end_timestamp=1797288599999&count=10000&sorting=asc
+GitHub 读取基准 741e3af679ebb4945856de4638caf9e03614a5f7
+latest.json	c07f7c0448567c611e45257ab4f05a11f5ced4e7	2026-12-15T00:34:30.059Z
+btc_daily.json	a5b4799d21128782cf711383cb2b6c353c264c74	2026-12-15T00:34:29.927Z
+history/15m/2026-12.csv	549e19f22fa0d5ad1fef23ca6d16587e6233763e	2026-12-15T00:38:46.810Z
+research/bitstamp_tail_15m.csv	e260922d000ed97018b1f598e947439963d94871	2026-12-15T00:35:19.420Z
+research/market_hourly.csv	bf48aad202ec4b38c17e51efa3d1661462cd5d78	2026-12-15T00:35:20.377Z
+research/market.json	8fe18e9abba495455239c101cc24e3e085a76fba	2026-12-15T00:35:20.965Z
+research/funding.csv	6570acbdd78de7940cf0fd9534aa35880cf3e19e	2026-12-15T00:35:19.684Z
+research/funding_okx.csv	5ae2b8c1563ebfc6adf221e715d076724bfbb97e	2026-12-15T00:35:19.413Z
+research/flow/quality_latest.json	aff687adbf7301ef6c279662edd0ea18a72f22fb	2026-12-15T00:38:46.467Z
+research/liquidation_sample.json	f7fe2f5c164c4eb5ecff7f15f6f81396e1546bf8	2026-12-15T00:35:19.423Z
+research/event_studies/2026-12-05/aligned_minutes.csv	619ce9f4cdd38aad5e0d511e7189fe6128fec3ee	2026-12-15T00:38:53.521Z
+research/event_studies/2026-12-05/raw_observations.csv	125423e8c04a0519075d0965ca47bf75640e5c9a	2026-12-15T00:38:53.873Z
+latest.json 和 btc_daily.json 在本次读取时均未覆盖 15 日重点时段，未用旧快照代替。5 日 Bitstamp 依月档核对，15 日用独立周期的 Bitstamp 响应核对。Bitstamp 15 日对照取自 2026-12-15T09:00:17.740+08:00 的 BTC/USD 15 分钟已收盘快照。GitHub 时间带 Z 表示原始 UTC。
+参考文档 https://bybit-exchange.github.io/docs/v5/market/open-interest  |  https://www.okx.com/docs-v5/en/  |  https://github.com/binance/binance-public-data
+缺失限制包括完整全市场现货和永续、全所逐笔清算、完整 Coinbase 与 Bybit 独立 CVD、Hyperliquid 原生历史合约和结算费率。网页八市场以外不外推，清算逐笔只抽样。工作簿使用标准 OOXML，已做结构与压缩数据回读校验，未在桌面 Excel 中渲染。
