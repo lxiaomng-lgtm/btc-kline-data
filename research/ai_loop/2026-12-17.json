@@ -1,0 +1,175 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-17",
+  "observed_at_bjt": "2026-12-17T19:22:19.486+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/daily/2026-12-17.json",
+    "research/ops/forward_progress.json",
+    "research/ai_loop/2026-12-16.json",
+    "research/ai_loop/2026-11-27.json",
+    "Bitstamp independent BTC plugin",
+    "https://farside.co.uk/btc/",
+    "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+  ],
+  "spot": {
+    "trade": 45729.9,
+    "trade_at": "2026-12-17T19:22:13+08:00",
+    "age_seconds": 6.486,
+    "closed_at": "2026-12-17T19:15:00+08:00",
+    "close": 45646.74,
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "missing": 0,
+      "invalid_ohlcv": 0
+    },
+    "low24": 42455.93,
+    "high24": 45796.2,
+    "returns_pct": {
+      "45m": 0.900655,
+      "3h": 1.184082,
+      "6h": 1.51347,
+      "24h": 4.318739
+    }
+  },
+  "market_forces": {
+    "daily_generated": "2026-12-17T18:16:13.901387+08:00",
+    "oi": {
+      "event_at": "2026-12-17T18:16:13.332+08:00",
+      "instrument": "OKX BTC-USDT-SWAP",
+      "btc": 32214.2831,
+      "contracts": 3221428.31,
+      "usd": 1454861453.362204,
+      "delta_btc": 1075.0505,
+      "change_pct": 3.452399,
+      "usd_change_pct": 6.688586,
+      "prior_event": "2026-12-16T18:00:31.903+08:00",
+      "prior_btc": 31139.2326,
+      "prior_usd": 1363652387.9424648
+    },
+    "funding": {
+      "event_at": "2026-12-17T18:15:28.594+08:00",
+      "rate_pct": 0.01,
+      "kind": "indicated not settled",
+      "period_hours": 8,
+      "settlement": "2026-12-18T00:00:00+08:00"
+    },
+    "spot_cvd": {
+      "event_at": "2026-12-17T18:15:00+08:00",
+      "source": "Binance BTCUSDT",
+      "window": "15m independent increment",
+      "btc": 54.76451
+    },
+    "contract_imbalance": {
+      "event_at": "2026-12-17T18:10:00+08:00",
+      "source": "OKX all BTC futures/swaps",
+      "window": "3h",
+      "pct": -3.62312,
+      "not_perpetual_cvd": true
+    },
+    "perpetual_cvd": null,
+    "liquidation_long": null,
+    "liquidation_short": null,
+    "synchronized_windows": null,
+    "interpretation": "Net contract expansion resumed, not proof of new longs or shorts; spot local buying positive, contract taker imbalance negative; no causal or leading evidence. All flow snapshots expired at research time."
+  },
+  "etf": {
+    "session": "2026-12-16",
+    "main_total_usd_m": -281.6,
+    "IBIT": -120.8,
+    "FBTC": -137.9,
+    "GBTC": -22.9,
+    "ARKB": null,
+    "history_total": 0,
+    "status": "source versions disagree; provisional",
+    "five_session_total": -1059.4
+  },
+  "quality": {
+    "today": {
+      "valid": 8,
+      "expected": 23
+    },
+    "rolling": {
+      "valid": 157,
+      "expected": 620
+    },
+    "scheduler": {
+      "receipts": 10,
+      "expected": 110
+    }
+  },
+  "forward": {
+    "receipts": 181,
+    "eligible": 42,
+    "development_3h": 4,
+    "development_6h": 5,
+    "validation": 0,
+    "forward": 0,
+    "minimum": 100
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "reason": "cross-day OI pair fails 165–195 minute trigger window; exhaustive receipt pairing not performed"
+    }
+  ],
+  "hypotheses": [],
+  "descriptive_test": {
+    "method": "Previously recorded close anchors; gross close-to-close; net exit*0.9995*0.996/(entry*1.0005*1.004)-1; no executable quote or spread; not frozen prediction or backtest",
+    "cases": [
+      {
+        "anchor": "2026-12-15T19:45:00+08:00",
+        "entry": 45370.21,
+        "horizon": "24h",
+        "exit": 43874,
+        "gross_pct": -3.297781,
+        "net_pct": -4.1642
+      },
+      {
+        "anchor": "2026-12-16T19:00:00+08:00",
+        "entry": 43671.91,
+        "outcomes": [
+          {
+            "horizon": "45m",
+            "exit": 43874,
+            "gross_pct": 0.462746,
+            "net_pct": -0.437366
+          },
+          {
+            "horizon": "3h",
+            "exit": 43739.2,
+            "gross_pct": 0.154081,
+            "net_pct": -0.743266
+          },
+          {
+            "horizon": "6h",
+            "exit": 42810.6,
+            "gross_pct": -1.972229,
+            "net_pct": -2.850525
+          },
+          {
+            "horizon": "24h",
+            "exit": 45371.55,
+            "gross_pct": 3.891838,
+            "net_pct": 2.961002
+          }
+        ]
+      }
+    ],
+    "limitations": "Overlapping horizons, two observed cases, no statistical inference, no sample split or parameter search."
+  },
+  "limitations": [
+    "No full archive audit or historical backtest",
+    "No synchronized OI or liquidation windows",
+    "Binance futures 451 and Bybit 403",
+    "ETF dual source mismatch"
+  ],
+  "next_steps": [
+    "Audit receipt pairs and missingness; retain frozen conditions",
+    "Test whether spot buying persists with OI expansion using future synchronized data; no new frozen hypothesis today"
+  ],
+  "no_strategy_changes": true
+}
