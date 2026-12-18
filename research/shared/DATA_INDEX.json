@@ -144,6 +144,15 @@
     {
       "url": "https://www.coinglass.com/zh/liquidations",
       "role": "BTC清算，注意非滚动窗口"
+    },
+    {
+      "id": "D09",
+      "ref": "research-d09-20261217-18",
+      "path": "research/event_studies/D09/",
+      "status": "PARTIAL",
+      "source": "Bitstamp BTC/USD、Binance BTCUSDT/BTCUSD_PERP、OKX BTC-USDT-SWAP，详见 sources.txt",
+      "coverage": "北京时间 2026-12-17 00:00 至 18 日 08:00。raw/ 原始 JSON，minutes.csv 1m 双 CVD，positions.csv 5m 双 OI，funding.csv 实际费率，liquidations.csv 分向事件，liq_1m.csv，windows.csv 与 supplement.csv 45m/3h/24h",
+      "missing": "OKX 17日08:48起部分样本，分页差异见 pagination_check.json。缺全市场清算、预测费率、线性直接USD和多所完整覆盖。"
     }
   ],
   "missing_private_sources": [
