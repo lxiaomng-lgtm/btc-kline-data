@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "repository": "lxiaomng-lgtm/btc-kline-data",
+  "note": "指向实际数据分支；本中心分支不是实时行情源。README-declared 表示由现有研究说明列出，本次未独立读取完整文件。",
+  "sources": [
+    {
+      "ref": "main",
+      "path": "latest.json",
+      "status": "partial_read",
+      "source": "Bitstamp BTC/USD",
+      "coverage": "声明192根15m已收盘K线；本次只读前40行，不能独立验收",
+      "freshness": "读取版本显示采集07:00:05.400 UTC+8；每次重新校验最新收盘与报价"
+    },
+    {
+      "ref": "main",
+      "path": "btc_daily.json",
+      "status": "partial_read",
+      "note": "读取版本生成于12-18 08:27:32.765456，显示末根15m收盘08:15；不替代08点冻结快照"
+    },
+    {
+      "ref": "main",
+      "path": "research/README.md",
+      "status": "read",
+      "note": "研究数据说明；原始人民币A/B/C账本未公开"
+    },
+    {
+      "ref": "main",
+      "path": "research/ops/forward_progress.json",
+      "status": "read",
+      "note": "前瞻独立样本进度，实时重读；本次快照 validation / forward 皆0"
+    },
+    {
+      "ref": "main",
+      "path": "research/ops/external-heartbeat.json",
+      "status": "read",
+      "note": "本次所读时间为12月1日，不代表当前健康度"
+    },
+    {
+      "ref": "main",
+      "path": "research/bitstamp_tail_15m.csv",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/prices.json",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/etf_history.csv",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/etf.json",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/etf_observations/",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/market_hourly.csv",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/funding.csv",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/funding_okx.csv",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/market.json",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/liquidation_sample.json",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "research/shadow_signals/",
+      "status": "README-declared"
+    },
+    {
+      "ref": "main",
+      "path": "history/backtests/baseline.json",
+      "status": "README-declared"
+    },
+    {
+      "ref": "research-btc-drops-20261205-1215",
+      "path": "research/event_studies/2026-12-05_vs_2026-12-15/BTC_20261205_原始数据.csv",
+      "status": "located_by_git_compare",
+      "note": "原始CSV待独立完整解析"
+    },
+    {
+      "ref": "research-btc-drops-20261205-1215",
+      "path": "research/event_studies/2026-12-05_vs_2026-12-15/BTC_20261215_原始数据.csv",
+      "status": "located_by_git_compare",
+      "note": "原始CSV待独立完整解析"
+    },
+    {
+      "ref": "research-btc-drops-20261205-1215",
+      "path": "research/event_studies/2026-12-05_vs_2026-12-15/BTC_两次暴跌_专项研究报告.md",
+      "status": "read_report"
+    },
+    {
+      "ref": "research-btc-drops-20261205-1215",
+      "path": "research/event_studies/2026-12-05_vs_2026-12-15/BTC_两次暴跌_时间对齐数据.xlsx",
+      "status": "located_by_git_compare",
+      "note": "工作簿已定位，待读取"
+    },
+    {
+      "ref": "research-btc-drops-20261205-1215",
+      "path": "research/event_studies/2026-12-05_vs_2026-12-15/BTC_数据来源与质量校验.txt",
+      "status": "partial_read_quality_notes"
+    },
+    {
+      "url": "https://farside.co.uk/btc/",
+      "role": "ETF主表"
+    },
+    {
+      "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+      "role": "同日全基金交叉核对"
+    },
+    {
+      "url": "https://www.coinglass.com/zh/open-interest/BTC",
+      "role": "OI图示，需注明计价和合约覆盖"
+    },
+    {
+      "url": "https://www.coinglass.com/zh/cvd/BTC",
+      "role": "现货/永续CVD"
+    },
+    {
+      "url": "https://www.coinglass.com/zh/liquidations",
+      "role": "BTC清算，注意非滚动窗口"
+    }
+  ],
+  "missing_private_sources": [
+    "2026-10-19 冻结 A/B/C 余额与事件链",
+    "冻结评分映射、确认信号、成交及费用细则原文",
+    "同步USD/CNY估值及历次净值高水位"
+  ],
+  "last_update_mode": "manual"
+}
