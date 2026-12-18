@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-12-18",
+  "status": "index_only_no_rule_changes",
+  "frozen_experiment_date": "2026-10-19",
+  "frozen_strategy_authoritative_path": null,
+  "private_ledger_authoritative_path": null,
+  "score_mapping_path": null,
+  "missing_reason": "本次未定位2026-10-19原始冻结策略及账户的可读权威文件。main/research/README.md明确原始A/B/C人民币账本未公开。不能将研究基准替代原账户。",
+  "existing_user_requirements": {
+    "timezone": "Asia/Shanghai",
+    "main_report": "08:00",
+    "etf_review": [
+      "12:00",
+      "13:00",
+      "14:00",
+      "16:00"
+    ],
+    "etf_score_max": {
+      "A_total": 12,
+      "B_continuity": 7,
+      "C_breadth": 5,
+      "D_concentration": 3,
+      "E_price_divergence": 3
+    },
+    "total_score_max": 100,
+    "etf_final": "Farside主表与All Data同日全基金一致、关键基金完整、逐项加总闭合，否则PENDING",
+    "trade": "完整冻结评分+确认信号+下一有效报价+既有费用模型；不倒填、不凭临时ETF或单一新增指标成交",
+    "history": "原冻结账本不可覆盖，修订带实际时间追加",
+    "market_force_module": "观察研究，不更改权重或交易规则"
+  },
+  "research_cost_one_way": 0.0045,
+  "research_cost_note": "独立历史研究约定；不得替代未核实的原账户费用模型",
+  "write_scope": "research-shared-hub documentation only; main/ledger/strategy/workflows/automation unchanged"
+}
