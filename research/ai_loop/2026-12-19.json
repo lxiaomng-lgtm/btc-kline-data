@@ -1,0 +1,167 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-19",
+  "observed_at_bjt": "2026-12-19T19:12:27.653+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/daily/2026-12-19.json",
+    "research/ops/forward_progress.json",
+    "research/ai_loop/2026-12-18.json",
+    "research/ai_loop/2026-11-27.json",
+    "Bitstamp independent BTC plugin",
+    "https://farside.co.uk/btc/",
+    "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+    "research-shared-hub:research/shared/DATA_REQUESTS.md"
+  ],
+  "spot": {
+    "trade": 47146.05,
+    "trade_at": "2026-12-19T19:12:18+08:00",
+    "age_seconds": 9.653,
+    "closed_at": "2026-12-19T19:00:00+08:00",
+    "close": 47137.29,
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "missing": 0,
+      "invalid_ohlcv": 0
+    },
+    "low24": 43789.57,
+    "high24": 47444.26,
+    "returns_pct": {
+      "45m": 0.380398,
+      "3h": -0.15579,
+      "6h": 0.579528,
+      "24h": 5.766893
+    }
+  },
+  "market_forces": {
+    "daily_generated": "2026-12-19T19:03:58.782688+08:00",
+    "oi": {
+      "instrument": "OKX BTC-USDT-SWAP linear",
+      "event_at": "2026-12-19T19:03:58.330+08:00",
+      "btc": 32519.0494,
+      "contracts": 3251904.94,
+      "usd": 1533871529.7189658,
+      "prior_btc": 32013.1436,
+      "prior_usd": 1424143108.8183253,
+      "delta_btc": 505.9058,
+      "change_pct": 1.5803065338450661,
+      "usd_change_pct": 7.704873212614638,
+      "expired": true
+    },
+    "funding": {
+      "event_at": "2026-12-19T19:03:26.806+08:00",
+      "rate_pct": 0.01,
+      "period_hours": 8,
+      "kind": "indicated not settled",
+      "settlement": "2026-12-20T00:00:00+08:00",
+      "expired": true
+    },
+    "spot_cvd": {
+      "event_at": "2026-12-19T19:00:00+08:00",
+      "source": "Binance BTCUSDT",
+      "window": "15m independent increment",
+      "btc": 68.68269
+    },
+    "contract_imbalance": {
+      "event_at": "2026-12-19T18:55:00+08:00",
+      "source": "OKX all BTC futures/swaps",
+      "window": "3h",
+      "pct": -0.2740367,
+      "not_perpetual_cvd": true
+    },
+    "perpetual_cvd": null,
+    "liquidation_long": null,
+    "liquidation_short": null,
+    "synchronized_windows": null,
+    "interpretation": "Price recovery and cross-day net OI expansion, local spot buying; not proof of new longs or squeeze. OI and funding expired at research time; unequal windows."
+  },
+  "etf": {
+    "session": "2026-12-18",
+    "main_total_usd_m": 12.6,
+    "history_total_usd_m": 12.6,
+    "funds": {
+      "IBIT": 18.6,
+      "FBTC": 3,
+      "BRRR": 2.3,
+      "HODL": 1.9,
+      "BTCW": -13.2
+    },
+    "status": "both direct pages agree, sum verified; alternate indexed snapshot -8.3; no formal ETF file change",
+    "week_total_usd_m": -902.4
+  },
+  "quality": {
+    "today": {
+      "valid": 8,
+      "expected": 24
+    },
+    "rolling": {
+      "valid": 182,
+      "expected": 684
+    },
+    "scheduler": {
+      "receipts": 13,
+      "expected": 115,
+      "schedule": 4
+    }
+  },
+  "forward": {
+    "receipts": 211,
+    "eligible": 55,
+    "development_3h": 6,
+    "development_6h": 6,
+    "validation": 0,
+    "forward": 0,
+    "minimum": 100
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "reason": "cross-day snapshots do not meet 165–195 minute interval; exhaustive archive pairing not performed"
+    }
+  ],
+  "hypotheses": [],
+  "descriptive_test": {
+    "anchor": "2026-12-18T19:45:00+08:00",
+    "entry": 44434.4,
+    "method": "close-to-close; net exit*.9995*.996/(entry*1.0005*1.004)-1; anchor before publication, not executable forecast",
+    "outcomes": [
+      {
+        "horizon": "45m",
+        "exit": 44500,
+        "gross_pct": 0.147633,
+        "net_pct": -0.749656
+      },
+      {
+        "horizon": "3h",
+        "exit": 45010.17,
+        "gross_pct": 1.295775,
+        "net_pct": 0.388199
+      },
+      {
+        "horizon": "6h",
+        "exit": 45678.14,
+        "gross_pct": 2.799048,
+        "net_pct": 1.878003
+      },
+      {
+        "horizon": "24h",
+        "status": "not matured"
+      }
+    ]
+  },
+  "limitations": [
+    "No exhaustive archive audit or historical backtest",
+    "No synchronized OI or directional liquidation windows",
+    "Binance futures 451, Bybit 403",
+    "D09 correct branch research-d09-20261217-18 path research/event_studies/D09/DATA_INDEX.json still 404"
+  ],
+  "next_steps": [
+    "Locate actual D09 filenames",
+    "Audit archived receipt pairs without relaxing frozen conditions",
+    "Complete 24h outcome"
+  ],
+  "no_strategy_changes": true
+}
