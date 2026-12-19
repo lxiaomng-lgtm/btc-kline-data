@@ -1,37 +1,37 @@
 {
   "schema": "btc_daily_v1",
-  "generated_at_bjt": "2026-12-19T10:26:04.574033+08:00",
-  "source_run_id": "50431530887",
+  "generated_at_bjt": "2026-12-19T10:31:10.089938+08:00",
+  "source_run_id": "50432069520",
   "price": {
-    "event_at": "2026-12-19T10:26:03+08:00",
-    "acquired_at": "2026-12-19T10:26:04.031991+08:00",
-    "requested_at": "2026-12-19T10:26:03.941610+08:00",
+    "event_at": "2026-12-19T10:31:09+08:00",
+    "acquired_at": "2026-12-19T10:31:09.607032+08:00",
+    "requested_at": "2026-12-19T10:31:09.445962+08:00",
     "source_published_at": null,
-    "age_seconds": 1.032,
+    "age_seconds": 0.607,
     "max_age_seconds": 30,
     "status": "valid",
     "endpoint": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
     "parameters": null,
     "value": {
-      "last": 47008.12,
-      "bid": 47001.36,
-      "ask": 47001.37
+      "last": 46902.41,
+      "bid": 46913.57,
+      "ask": 46913.58
     },
-    "valid_until_bjt": "2026-12-19T10:26:33+08:00"
+    "valid_until_bjt": "2026-12-19T10:31:39+08:00"
   },
   "price_fallback": null,
   "candles": {
     "15m": {
-      "expected_closed_at": "2026-12-19T10:15:00+08:00",
-      "actual_closed_at": "2026-12-19T10:15:00+08:00",
+      "expected_closed_at": "2026-12-19T10:30:00+08:00",
+      "actual_closed_at": "2026-12-19T10:30:00+08:00",
       "status": "valid",
-      "forming_since": "2026-12-19T10:15:00+08:00",
+      "forming_since": "2026-12-19T10:30:00+08:00",
       "ohlcv": {
-        "open": 46982.37,
-        "high": 47155.21,
-        "low": 46900.01,
-        "close": 47150.4,
-        "volume_btc": 8.16584254
+        "open": 47138.62,
+        "high": 47147.6,
+        "low": 46900.0,
+        "close": 46900.0,
+        "volume_btc": 19.54905547
       },
       "alignment": "Asia/Shanghai 08:00 anchor"
     },
@@ -96,7 +96,7 @@
     "status": "FINAL",
     "us_session": "2026-12-11",
     "observed_at": "2026-12-17T01:54:32.910826+00:00",
-    "observation_age_seconds": 174692.26906108856,
+    "observation_age_seconds": 174997.5869424343,
     "total_usd_m": -197.2,
     "source_last_session_listed": "2026-12-16",
     "freshness": "review_etf_release_calendar",
@@ -121,28 +121,28 @@
   },
   "live_market": {
     "bitstamp_price": {
-      "event_at": "2026-12-19T10:26:03+08:00",
-      "acquired_at": "2026-12-19T10:26:04.031991+08:00",
-      "requested_at": "2026-12-19T10:26:03.941610+08:00",
+      "event_at": "2026-12-19T10:31:09+08:00",
+      "acquired_at": "2026-12-19T10:31:09.607032+08:00",
+      "requested_at": "2026-12-19T10:31:09.445962+08:00",
       "source_published_at": null,
-      "age_seconds": 1.032,
+      "age_seconds": 0.607,
       "max_age_seconds": 30,
       "status": "valid",
       "endpoint": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
       "parameters": null,
       "value": {
-        "last": 47008.12,
-        "bid": 47001.36,
-        "ask": 47001.37
+        "last": 46902.41,
+        "bid": 46913.57,
+        "ask": 46913.58
       },
-      "valid_until_bjt": "2026-12-19T10:26:33+08:00"
+      "valid_until_bjt": "2026-12-19T10:31:39+08:00"
     },
     "coinbase_price": {
-      "event_at": "2026-12-19T10:26:03.636292+08:00",
-      "acquired_at": "2026-12-19T10:26:04.010601+08:00",
-      "requested_at": "2026-12-19T10:26:03.942439+08:00",
+      "event_at": "2026-12-19T10:31:08.707712+08:00",
+      "acquired_at": "2026-12-19T10:31:09.508516+08:00",
+      "requested_at": "2026-12-19T10:31:09.446493+08:00",
       "source_published_at": null,
-      "age_seconds": 0.374,
+      "age_seconds": 0.801,
       "max_age_seconds": 30,
       "status": "valid",
       "endpoint": "https://api.coinbase.com/api/v3/brokerage/market/products/BTC-USD/ticker",
@@ -150,18 +150,18 @@
         "limit": 1
       },
       "value": {
-        "last": 46996.14,
-        "bid": 46996.13,
-        "ask": 46996.14
+        "last": 46909.86,
+        "bid": 46909.79,
+        "ask": 46909.86
       },
-      "valid_until_bjt": "2026-12-19T10:26:33.636292+08:00"
+      "valid_until_bjt": "2026-12-19T10:31:38.707712+08:00"
     },
     "bitstamp_15m": {
-      "event_at": "2026-12-19T10:15:00+08:00",
-      "acquired_at": "2026-12-19T10:26:04.572389+08:00",
-      "requested_at": "2026-12-19T10:26:03.943069+08:00",
+      "event_at": "2026-12-19T10:30:00+08:00",
+      "acquired_at": "2026-12-19T10:31:10.001819+08:00",
+      "requested_at": "2026-12-19T10:31:09.446846+08:00",
       "source_published_at": null,
-      "age_seconds": 664.572,
+      "age_seconds": 70.002,
       "max_age_seconds": 960,
       "status": "valid",
       "endpoint": "https://www.bitstamp.net/api/v2/ohlc/btcusd/",
@@ -175,14 +175,14 @@
         "missing": 0,
         "duplicates": 0
       },
-      "valid_until_bjt": "2026-12-19T10:31:00+08:00"
+      "valid_until_bjt": "2026-12-19T10:46:00+08:00"
     },
     "binance_spot_cvd": {
-      "event_at": "2026-12-19T10:15:00+08:00",
-      "acquired_at": "2026-12-19T10:26:04.532475+08:00",
-      "requested_at": "2026-12-19T10:26:03.943795+08:00",
+      "event_at": "2026-12-19T10:30:00+08:00",
+      "acquired_at": "2026-12-19T10:31:10.088976+08:00",
+      "requested_at": "2026-12-19T10:31:09.447170+08:00",
       "source_published_at": null,
-      "age_seconds": 664.532,
+      "age_seconds": 70.089,
       "max_age_seconds": 1100,
       "status": "valid",
       "endpoint": "https://data-api.binance.vision/api/v3/klines",
@@ -194,15 +194,15 @@
       "value": {
         "period_seconds": 900,
         "unit": "BTC",
-        "increment": 35.26116999999999
+        "increment": -73.93056999999999
       },
-      "valid_until_bjt": "2026-12-19T10:33:20+08:00"
+      "valid_until_bjt": "2026-12-19T10:48:20+08:00"
     },
     "binance_perpetual_cvd": {
       "status": "unavailable",
       "event_at": null,
-      "acquired_at": "2026-12-19T10:26:04.075948+08:00",
-      "requested_at": "2026-12-19T10:26:03.944280+08:00",
+      "acquired_at": "2026-12-19T10:31:09.585179+08:00",
+      "requested_at": "2026-12-19T10:31:09.447624+08:00",
       "source_published_at": null,
       "endpoint": "https://fapi.binance.com/fapi/v1/klines",
       "parameters": {
@@ -216,8 +216,8 @@
     "binance_oi": {
       "status": "unavailable",
       "event_at": null,
-      "acquired_at": "2026-12-19T10:26:04.082822+08:00",
-      "requested_at": "2026-12-19T10:26:03.944996+08:00",
+      "acquired_at": "2026-12-19T10:31:09.592621+08:00",
+      "requested_at": "2026-12-19T10:31:09.448397+08:00",
       "source_published_at": null,
       "endpoint": "https://fapi.binance.com/futures/data/openInterestHist",
       "parameters": {
@@ -231,8 +231,8 @@
     "bybit_oi": {
       "status": "unavailable",
       "event_at": null,
-      "acquired_at": "2026-12-19T10:26:04.106427+08:00",
-      "requested_at": "2026-12-19T10:26:03.949404+08:00",
+      "acquired_at": "2026-12-19T10:31:09.575955+08:00",
+      "requested_at": "2026-12-19T10:31:09.450716+08:00",
       "source_published_at": null,
       "endpoint": "https://api.bybit.com/v5/market/open-interest",
       "parameters": {
@@ -245,11 +245,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     "okx_oi": {
-      "event_at": "2026-12-19T10:26:04.113000+08:00",
-      "acquired_at": "2026-12-19T10:26:04.188035+08:00",
-      "requested_at": "2026-12-19T10:26:03.951124+08:00",
+      "event_at": "2026-12-19T10:31:09.646000+08:00",
+      "acquired_at": "2026-12-19T10:31:09.730036+08:00",
+      "requested_at": "2026-12-19T10:31:09.452715+08:00",
       "source_published_at": null,
-      "age_seconds": 0.075,
+      "age_seconds": 0.084,
       "max_age_seconds": 120,
       "status": "valid",
       "endpoint": "https://www.okx.com/api/v5/public/open-interest",
@@ -259,18 +259,18 @@
       },
       "value": {
         "instrument": "BTC-USDT-SWAP",
-        "contracts": 3103241.0300000124,
-        "btc": 31032.410300000127,
-        "usd": 1459373572.142226
+        "contracts": 3106232.1000000117,
+        "btc": 31062.321000000116,
+        "usd": 1457649112.6386056
       },
-      "valid_until_bjt": "2026-12-19T10:28:04.113000+08:00"
+      "valid_until_bjt": "2026-12-19T10:33:09.646000+08:00"
     },
     "okx_funding": {
-      "event_at": "2026-12-19T10:25:04.801000+08:00",
-      "acquired_at": "2026-12-19T10:26:04.188648+08:00",
-      "requested_at": "2026-12-19T10:26:03.953021+08:00",
+      "event_at": "2026-12-19T10:31:07.651000+08:00",
+      "acquired_at": "2026-12-19T10:31:09.735292+08:00",
+      "requested_at": "2026-12-19T10:31:09.455753+08:00",
       "source_published_at": null,
-      "age_seconds": 59.388,
+      "age_seconds": 2.084,
       "max_age_seconds": 300,
       "status": "valid",
       "endpoint": "https://www.okx.com/api/v5/public/funding-rate",
@@ -279,19 +279,19 @@
       },
       "value": {
         "instrument": "BTC-USDT-SWAP",
-        "rate": 6.54122485217e-05,
+        "rate": 6.66495615292e-05,
         "funding_event_at": "2026-12-19T16:00:00+08:00",
         "next_funding_at": "2026-12-20T00:00:00+08:00",
         "kind": "live indicated rate; separate from settled funding"
       },
-      "valid_until_bjt": "2026-12-19T10:30:04.801000+08:00"
+      "valid_until_bjt": "2026-12-19T10:36:07.651000+08:00"
     },
     "okx_btc_contract_taker_delta": {
-      "event_at": "2026-12-19T10:20:00+08:00",
-      "acquired_at": "2026-12-19T10:26:04.191202+08:00",
-      "requested_at": "2026-12-19T10:26:03.957960+08:00",
+      "event_at": "2026-12-19T10:25:00+08:00",
+      "acquired_at": "2026-12-19T10:31:09.755868+08:00",
+      "requested_at": "2026-12-19T10:31:09.458627+08:00",
       "source_published_at": null,
-      "age_seconds": 364.191,
+      "age_seconds": 369.756,
       "max_age_seconds": 1200,
       "status": "valid",
       "endpoint": "https://www.okx.com/api/v5/rubik/stat/taker-volume",
@@ -305,18 +305,18 @@
         "market_scope": "BTC all OKX futures/swaps, not Binance BTCUSDT or exact BTC-USDT-SWAP",
         "unit": "OKX native volume units (not verified as BTC); use dimensionless imbalance",
         "period_seconds": 300,
-        "latest_increment": -754695.2162999995,
-        "imbalance_3h": 0.05255645607782456
+        "latest_increment": 83203.1743999999,
+        "imbalance_3h": 0.050191089684519935
       },
-      "valid_until_bjt": "2026-12-19T10:40:00+08:00"
+      "valid_until_bjt": "2026-12-19T10:45:00+08:00"
     },
     "coinbase_bitstamp_live_premium": {
       "status": "valid",
-      "event_at": "2026-12-19T10:26:03+08:00",
-      "acquired_at": "2026-12-19T10:26:04.031991+08:00",
+      "event_at": "2026-12-19T10:31:08.707712+08:00",
+      "acquired_at": "2026-12-19T10:31:09.607032+08:00",
       "source_published_at": null,
       "value": {
-        "basis_points": -1.1127336408234267,
+        "basis_points": -0.7993421946628221,
         "maximum_event_separation_seconds": 15
       }
     }
@@ -493,21 +493,21 @@
     "reconciliation_errors": 0,
     "scheduler": {
       "expected_by_clock": 63,
-      "receipts": 8,
+      "receipts": 9,
       "event_receipts": {
         "workflow_dispatch": 3,
         "workflow_run": 3,
-        "schedule": 2
+        "schedule": 3
       },
       "github_run_api": {
         "events": {
+          "schedule": 3,
           "workflow_run": 3,
-          "workflow_dispatch": 3,
-          "schedule": 2
+          "workflow_dispatch": 3
         },
         "run_status": {
           "in_progress": 1,
-          "success": 7
+          "success": 8
         },
         "queue_wait_seconds": [
           0,
@@ -517,18 +517,19 @@
           0,
           0,
           0,
+          0,
           0
         ],
-        "api_total": 8,
+        "api_total": 9,
         "truncated": false
       }
     },
     "kline_15m": {
-      "event_at": "2026-12-19T10:15:00+08:00",
-      "acquired_at": "2026-12-19T10:26:04.572389+08:00",
-      "requested_at": "2026-12-19T10:26:03.943069+08:00",
+      "event_at": "2026-12-19T10:30:00+08:00",
+      "acquired_at": "2026-12-19T10:31:10.001819+08:00",
+      "requested_at": "2026-12-19T10:31:09.446846+08:00",
       "source_published_at": null,
-      "age_seconds": 664.572,
+      "age_seconds": 70.002,
       "max_age_seconds": 960,
       "status": "valid",
       "endpoint": "https://www.bitstamp.net/api/v2/ohlc/btcusd/",
@@ -542,7 +543,7 @@
         "missing": 0,
         "duplicates": 0
       },
-      "valid_until_bjt": "2026-12-19T10:31:00+08:00"
+      "valid_until_bjt": "2026-12-19T10:46:00+08:00"
     },
     "funding_live_validity": {
       "bitstamp_price": "valid",
@@ -565,8 +566,8 @@
   "forward_research": {
     "protocol": "btc-flow-forward-2026-11-27-v1",
     "protocol_sha256": "d1e804a60fb945287833e60a8fa61bc628dbc0c5622d81e52960049929fa8fed",
-    "receipts": 206,
-    "eligible_feature_sets": 53,
+    "receipts": 207,
+    "eligible_feature_sets": 54,
     "comparisons": {
       "3h": {
         "completed_independent_samples": {
