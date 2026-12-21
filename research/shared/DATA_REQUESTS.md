@@ -30,3 +30,7 @@
 建议输出CSV/JSON原始数据、来源与校验说明、简短对照结果；仅写入独立研究分支，回填共享索引和任务状态（真实验收后才能标VERIFIED）；不得改main、冻结策略、账本或原调度，不将任何单一OI/CVD现象作为交易信号。若需用户协助，明确页面、日期、粒度、导出字段。
 
 [独立分支原始数据及复算说明](https://github.com/lxiaomng-lgtm/btc-kline-data/tree/research-d09-20261217-18/research/event_studies/D09/) · 2026-12-18 已回读。Bitstamp、Binance 1m 价格，币安 1m 双 CVD、5m 双 OI 和实际费率覆盖全窗。OKX 清算仅 17 日 08:48 起部分记录，有分页差异。预测费率、线性直接 USD、多所完整序列待补。详见 DATA_INDEX.json。
+
+## D10（P1 / PARTIAL）：12月21日05:30—07:15早晨下跌
+
+已实际采集并回读 [D10原始数据与复算](https://github.com/lxiaomng-lgtm/btc-kline-data/tree/research-d10-20261221/research/event_studies/D10/)：Binance BTCUSDT 现货/线性永续各225根1m、46个5m原生及USDT名义OI端点、8h实际费率，Bitstamp 15m独立核对。06:47价格低点；06:45原生OI采样低点，07:30恢复约98.7%（相对06:30到06:45降幅）。07:15—08:45 OI增加1127.441 BTC而永续CVD下降399.08 BTC，方向未知。缺同窗BTC多空清算、更多交易所、反向OI、预测费率、严格同步标记价。优先补2026-12-21 05:00—09:00 BJT，分钟级或平台实际粒度，3/6/24h窗口实际结束后再记录价格。另研究全天各时段相同阈值急跌频率、周末与夏冬令时差异，含未急跌样本；时间顺序样本外、单边成本0.45%、纯价格基准。仅研究，禁止改策略/账本/main/调度。
