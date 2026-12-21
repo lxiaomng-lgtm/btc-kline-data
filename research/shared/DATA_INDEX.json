@@ -171,6 +171,15 @@
       "source": "main/history/15m/ Bitstamp BTC/USD 62 monthly CSV SHA manifest, verified 180130 candles",
       "coverage": "2021-11-01–2026-12-21 08:30 BJT; 1876 full days; 30m and 1h timing, DST/weekend, forward 3/6/24h with 0.45% each side, pre-Dec historical holdout. results.json and README.md exact readback.",
       "missing": "Same-scope minute OI, dual CVD, liquidation, funding observations and prospectively locked independent samples. D10 outcomes not yet elapsed."
+    },
+    {
+      "id": "D12",
+      "ref": "research-d12-flow-confirmation-20261221",
+      "path": "research/event_studies/D12/",
+      "status": "PARTIAL",
+      "source": "GitHub Actions artifact 15171645691 verified SHA256, Binance 15m dual CVD and native OI, Bitstamp history",
+      "coverage": "177840 flow rows, 1207 matched 30m drops, 545 non-overlapping all-day samples; 2025-2026 Nov holdout and sensitivity. D10 3H outcome verified. Study code and event sample CSVs persisted.",
+      "missing": "full original artifact not preserved here, expires Dec27; minute cross-venue liquidations, strict first-available timestamp, prospective data; D10 6/24h not elapsed"
     }
   ],
   "missing_private_sources": [
