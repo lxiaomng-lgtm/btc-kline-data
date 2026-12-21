@@ -1,0 +1,1171 @@
+{
+  "artifact_id": 15171645691,
+  "price_rows": 180130,
+  "flow_rows": 177840,
+  "flow_start": "2021-10-31T16:00:00+00:00",
+  "flow_end": "2026-11-27T04:00:00+00:00",
+  "coverage_nonnull": {
+    "spot_cvd_delta_btc": 177785,
+    "spot_volume_btc": 177785,
+    "perp_cvd_delta_btc": 177696,
+    "perp_volume_btc": 177696,
+    "open_interest_binance_btc": 177485
+  },
+  "aligned_price_drop_n": 158,
+  "aligned_price_drop_valid_n": 156,
+  "first_event": "2021-11-30 23:30:00+08:00",
+  "last_event": "2026-11-23 22:30:00+08:00",
+  "results": {
+    "dev": {
+      "all": {
+        "raw": 120,
+        "dedup": 86,
+        "groups": {
+          "all_price_drops": {
+            "n": 86,
+            "months": 32,
+            "3": {
+              "mean_net": -0.009573651718826773,
+              "median_net": -0.009238321479576261,
+              "win": 0.26744186046511625,
+              "mean_gross": -0.0006195209960437875,
+              "monthly_bootstrap_95": [
+                -0.012818929816193921,
+                -0.005736504605232737
+              ]
+            },
+            "6": {
+              "mean_net": -0.00994457701587243,
+              "median_net": -0.007862139402416257,
+              "win": 0.2558139534883721,
+              "mean_gross": -0.0009937997111441068,
+              "monthly_bootstrap_95": [
+                -0.01432883271798425,
+                -0.005070553988160852
+              ]
+            },
+            "24": {
+              "mean_net": -0.003015879046134722,
+              "median_net": -0.003970556014319504,
+              "win": 0.47674418604651164,
+              "mean_gross": 0.005997538421052289,
+              "monthly_bootstrap_95": [
+                -0.009395018439898374,
+                0.0044129541554480825
+              ]
+            }
+          },
+          "event_OI_down": {
+            "n": 67,
+            "months": 32,
+            "3": {
+              "mean_net": -0.01157477835362926,
+              "median_net": -0.010844158676764803,
+              "win": 0.23880597014925373,
+              "mean_gross": -0.00263873918254213,
+              "monthly_bootstrap_95": [
+                -0.015461561248454516,
+                -0.0072793869805976245
+              ]
+            },
+            "6": {
+              "mean_net": -0.012414701412069334,
+              "median_net": -0.009203970655320304,
+              "win": 0.19402985074626866,
+              "mean_gross": -0.003486255719159979,
+              "monthly_bootstrap_95": [
+                -0.017661256439586305,
+                -0.00618507230124332
+              ]
+            },
+            "24": {
+              "mean_net": -0.005783180676798195,
+              "median_net": -0.007257468584716209,
+              "win": 0.44776119402985076,
+              "mean_gross": 0.003205218493376292,
+              "monthly_bootstrap_95": [
+                -0.017018599065394175,
+                0.004861869282655707
+              ]
+            }
+          },
+          "event_OI_up_perp_sell": {
+            "n": 11,
+            "months": 10,
+            "3": {
+              "mean_net": -0.0014440358260542656,
+              "median_net": -0.006424473525347918,
+              "win": 0.45454545454545453,
+              "mean_gross": 0.007583592177527263,
+              "monthly_bootstrap_95": [
+                -0.011245023735195429,
+                0.0086972191494964
+              ]
+            },
+            "6": {
+              "mean_net": -0.000831418960937252,
+              "median_net": -0.001225418571377257,
+              "win": 0.36363636363636365,
+              "mean_gross": 0.008201747517567515,
+              "monthly_bootstrap_95": [
+                -0.010723663003014505,
+                0.007520204720919348
+              ]
+            },
+            "24": {
+              "mean_net": 0.01227943376522705,
+              "median_net": 0.01608878351780252,
+              "win": 0.5454545454545454,
+              "mean_gross": 0.021431131308056697,
+              "monthly_bootstrap_95": [
+                -0.022592589675334097,
+                0.04430888496231137
+              ]
+            }
+          },
+          "event_both_sell": {
+            "n": 85,
+            "months": 32,
+            "3": {
+              "mean_net": -0.009134274662606502,
+              "median_net": -0.009047570784255443,
+              "win": 0.27058823529411763,
+              "mean_gross": -0.00017617167110831546,
+              "monthly_bootstrap_95": [
+                -0.01243535696109449,
+                -0.005318901519388599
+              ]
+            },
+            "6": {
+              "mean_net": -0.009501408323850435,
+              "median_net": -0.007434203606889178,
+              "win": 0.25882352941176473,
+              "mean_gross": -0.0005466244714292971,
+              "monthly_bootstrap_95": [
+                -0.013801306807634698,
+                -0.00483113208476185
+              ]
+            },
+            "24": {
+              "mean_net": -0.003158703163375012,
+              "median_net": -0.004219606326350989,
+              "win": 0.47058823529411764,
+              "mean_gross": 0.005853423076232729,
+              "monthly_bootstrap_95": [
+                -0.009510833199652138,
+                0.0042956087080258465
+              ]
+            }
+          },
+          "event_spot_buy_perp_sell": {
+            "n": 1,
+            "months": 1,
+            "3": {
+              "mean_net": -0.04692070149754979,
+              "median_net": -0.04692070149754979,
+              "win": 0.0,
+              "mean_gross": -0.03830421361555891,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.04761391583774188,
+              "median_net": -0.04761391583774188,
+              "win": 0.0,
+              "mean_gross": -0.039003695086902934,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": 0.009124170919289964,
+              "median_net": 0.009124170919289964,
+              "win": 1.0,
+              "mean_gross": 0.01824734273071482,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "price_bounce_ge_0.3pct": {
+            "n": 34,
+            "months": 21,
+            "3": {
+              "mean_net": -0.011091708749827834,
+              "median_net": -0.009665928734209128,
+              "win": 0.14705882352941177,
+              "mean_gross": -0.002151302299550122,
+              "monthly_bootstrap_95": [
+                -0.015203685117501099,
+                -0.006989552150343234
+              ]
+            },
+            "6": {
+              "mean_net": -0.009656357715479135,
+              "median_net": -0.007502739214452381,
+              "win": 0.17647058823529413,
+              "mean_gross": -0.0007029747114001904,
+              "monthly_bootstrap_95": [
+                -0.01535667684683139,
+                -0.0033172574038935676
+              ]
+            },
+            "24": {
+              "mean_net": 0.0024226913826212873,
+              "median_net": -0.004895492980240279,
+              "win": 0.47058823529411764,
+              "mean_gross": 0.0114852772414294,
+              "monthly_bootstrap_95": [
+                -0.007513938404617115,
+                0.01383063001274006
+              ]
+            }
+          },
+          "bounce_dual_buy": {
+            "n": 20,
+            "months": 17,
+            "3": {
+              "mean_net": -0.011708573848858822,
+              "median_net": -0.008987619774431299,
+              "win": 0.2,
+              "mean_gross": -0.00277374428044076,
+              "monthly_bootstrap_95": [
+                -0.017838210812644046,
+                -0.005755923690053761
+              ]
+            },
+            "6": {
+              "mean_net": -0.009206238827289593,
+              "median_net": -0.007502739214452381,
+              "win": 0.25,
+              "mean_gross": -0.00024878644099698424,
+              "monthly_bootstrap_95": [
+                -0.016354427605074218,
+                -0.0010042510052217625
+              ]
+            },
+            "24": {
+              "mean_net": 0.0023896714437742104,
+              "median_net": -0.003066710955514085,
+              "win": 0.5,
+              "mean_gross": 0.01145195877978008,
+              "monthly_bootstrap_95": [
+                -0.005028094063890093,
+                0.010189660645324117
+              ]
+            }
+          },
+          "bounce_dual_buy_OI_up": {
+            "n": 5,
+            "months": 5,
+            "3": {
+              "mean_net": -0.007868646528171874,
+              "median_net": -0.007483977917283169,
+              "win": 0.0,
+              "mean_gross": 0.0011008986061790793,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.01180761038940643,
+              "median_net": -0.011484926502157933,
+              "win": 0.2,
+              "mean_gross": -0.0028736761789641906,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.0011312311198647285,
+              "median_net": 0.0007729346142035798,
+              "win": 0.6,
+              "mean_gross": 0.007899224851929376,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "bounce_OI_down_spot_nonpositive": {
+            "n": 6,
+            "months": 6,
+            "3": {
+              "mean_net": -0.007324113596420027,
+              "median_net": -0.008056306828203186,
+              "win": 0.16666666666666666,
+              "mean_gross": 0.0016503544875901555,
+              "monthly_bootstrap_95": [
+                -0.012340542358510787,
+                -0.0019895222717120444
+              ]
+            },
+            "6": {
+              "mean_net": -0.012219872007998752,
+              "median_net": -0.010540049983228772,
+              "win": 0.0,
+              "mean_gross": -0.003289664924193747,
+              "monthly_bootstrap_95": [
+                -0.020950941387277194,
+                -0.005166162390525467
+              ]
+            },
+            "24": {
+              "mean_net": -0.00162772180415847,
+              "median_net": -0.002441705663124072,
+              "win": 0.5,
+              "mean_gross": 0.007398245552709885,
+              "monthly_bootstrap_95": [
+                -0.03059283795330997,
+                0.030811827513753665
+              ]
+            }
+          },
+          "bounce_perp_buy_spot_nonpositive": {
+            "n": 8,
+            "months": 8,
+            "3": {
+              "mean_net": -0.01184016464465805,
+              "median_net": -0.010857096512073117,
+              "win": 0.0,
+              "mean_gross": -0.0029065247469202277,
+              "monthly_bootstrap_95": [
+                -0.014296931782687887,
+                -0.009615157886712945
+              ]
+            },
+            "6": {
+              "mean_net": -0.006466302929006587,
+              "median_net": -0.00969540510846828,
+              "win": 0.125,
+              "mean_gross": 0.0025159203493850535,
+              "monthly_bootstrap_95": [
+                -0.01324689848169813,
+                0.0013326623515001405
+              ]
+            },
+            "24": {
+              "mean_net": 0.014048701427512841,
+              "median_net": 0.000939325442169292,
+              "win": 0.5,
+              "mean_gross": 0.023216394358550038,
+              "monthly_bootstrap_95": [
+                -0.011880644555045736,
+                0.043045412756471134
+              ]
+            }
+          },
+          "no_bounce_perp_sell_OI_up": {
+            "n": 16,
+            "months": 16,
+            "3": {
+              "mean_net": -0.013716108938343068,
+              "median_net": -0.010499652454774688,
+              "win": 0.125,
+              "mean_gross": -0.004799428858428649,
+              "monthly_bootstrap_95": [
+                -0.021617905668431005,
+                -0.006113828800390058
+              ]
+            },
+            "6": {
+              "mean_net": -0.013186780935938211,
+              "median_net": -0.010094077029089266,
+              "win": 0.1875,
+              "mean_gross": -0.004265315369311941,
+              "monthly_bootstrap_95": [
+                -0.020497718920702658,
+                -0.005940653443391105
+              ]
+            },
+            "24": {
+              "mean_net": -0.006503149294350932,
+              "median_net": -0.01457067544735502,
+              "win": 0.4375,
+              "mean_gross": 0.0024787408677291595,
+              "monthly_bootstrap_95": [
+                -0.02389188515379241,
+                0.013119860872740837
+              ]
+            }
+          },
+          "OI_down_event_then_bounce_dual_buy": {
+            "n": 16,
+            "months": 14,
+            "3": {
+              "mean_net": -0.012374390556578949,
+              "median_net": -0.010771780582701396,
+              "win": 0.1875,
+              "mean_gross": -0.003445580426000662,
+              "monthly_bootstrap_95": [
+                -0.02036813358786835,
+                -0.005659307011831137
+              ]
+            },
+            "6": {
+              "mean_net": -0.011945095236601859,
+              "median_net": -0.00995100410329719,
+              "win": 0.1875,
+              "mean_gross": -0.003012403983090592,
+              "monthly_bootstrap_95": [
+                -0.021155615522376353,
+                -0.0018610792260358932
+              ]
+            },
+            "24": {
+              "mean_net": -0.0027713224332653053,
+              "median_net": -0.007464875139967575,
+              "win": 0.375,
+              "mean_gross": 0.006244305992752275,
+              "monthly_bootstrap_95": [
+                -0.009474002677956521,
+                0.0050411103072661315
+              ]
+            }
+          }
+        }
+      },
+      "morning": {
+        "raw": 5,
+        "dedup": 5,
+        "groups": {
+          "all_price_drops": {
+            "n": 5,
+            "months": 5,
+            "3": {
+              "mean_net": -0.00889833712834942,
+              "median_net": -0.00746417661327925,
+              "win": 0.0,
+              "mean_gross": 6.189889962116002e-05,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.008557218615848617,
+              "median_net": -0.008290075197943336,
+              "win": 0.2,
+              "mean_gross": 0.0004061013564841343,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.0043437521964615035,
+              "median_net": -0.010483612866306502,
+              "win": 0.4,
+              "mean_gross": 0.0046576603904111115,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "event_OI_down": {
+            "n": 4,
+            "months": 4,
+            "3": {
+              "mean_net": -0.009996838089482568,
+              "median_net": -0.010578640718226895,
+              "win": 0.0,
+              "mean_gross": -0.001046533260557897,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.01027739587672502,
+              "median_net": -0.01150426567041285,
+              "win": 0.25,
+              "mean_gross": -0.00132962748183868,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.008552971512637841,
+              "median_net": -0.014882969728033546,
+              "win": 0.25,
+              "mean_gross": 0.0004103868564089841,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "event_OI_up_perp_sell": {
+            "n": 0,
+            "months": 0
+          },
+          "event_both_sell": {
+            "n": 5,
+            "months": 5,
+            "3": {
+              "mean_net": -0.00889833712834942,
+              "median_net": -0.00746417661327925,
+              "win": 0.0,
+              "mean_gross": 6.189889962116002e-05,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.008557218615848617,
+              "median_net": -0.008290075197943336,
+              "win": 0.2,
+              "mean_gross": 0.0004061013564841343,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.0043437521964615035,
+              "median_net": -0.010483612866306502,
+              "win": 0.4,
+              "mean_gross": 0.0046576603904111115,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "event_spot_buy_perp_sell": {
+            "n": 0,
+            "months": 0
+          },
+          "price_bounce_ge_0.3pct": {
+            "n": 4,
+            "months": 4,
+            "3": {
+              "mean_net": -0.010696618820149467,
+              "median_net": -0.010578640718226895,
+              "win": 0.0,
+              "mean_gross": -0.0017526404870319146,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.013148599969834834,
+              "median_net": -0.01150426567041285,
+              "win": 0.0,
+              "mean_gross": -0.004226789221194571,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.01582060103717553,
+              "median_net": -0.014882969728033546,
+              "win": 0.25,
+              "mean_gross": -0.006922947003358049,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "bounce_dual_buy": {
+            "n": 3,
+            "months": 3,
+            "3": {
+              "mean_net": -0.00855387157342354,
+              "median_net": -0.00746417661327925,
+              "win": 0.0,
+              "mean_gross": 0.0004094786584589727,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.012625314578818991,
+              "median_net": -0.008290075197943336,
+              "win": 0.0,
+              "mean_gross": -0.003698772972801375,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.014666692519647176,
+              "median_net": -0.010483612866306502,
+              "win": 0.3333333333333333,
+              "mean_gross": -0.005758606364626551,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "bounce_dual_buy_OI_up": {
+            "n": 0,
+            "months": 0
+          },
+          "bounce_OI_down_spot_nonpositive": {
+            "n": 0,
+            "months": 0
+          },
+          "bounce_perp_buy_spot_nonpositive": {
+            "n": 1,
+            "months": 1,
+            "3": {
+              "mean_net": -0.01712486056032725,
+              "median_net": -0.01712486056032725,
+              "win": 0.0,
+              "mean_gross": -0.008238997923504576,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.014718456142882363,
+              "median_net": -0.014718456142882363,
+              "win": 0.0,
+              "mean_gross": -0.0058108379663741605,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.01928232658976059,
+              "median_net": -0.01928232658976059,
+              "win": 0.0,
+              "mean_gross": -0.010415968919552543,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "no_bounce_perp_sell_OI_up": {
+            "n": 0,
+            "months": 0
+          },
+          "OI_down_event_then_bounce_dual_buy": {
+            "n": 2,
+            "months": 2,
+            "3": {
+              "mean_net": -0.010578640718226895,
+              "median_net": -0.010578640718226895,
+              "win": 0.0,
+              "mean_gross": -0.001633595782480235,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.018099717082056987,
+              "median_net": -0.018099717082056987,
+              "win": 0.0,
+              "mean_gross": -0.009222667814089758,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.02824660131359269,
+              "median_net": -0.02824660131359269,
+              "win": 0.0,
+              "mean_gross": -0.019461286810149636,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          }
+        }
+      }
+    },
+    "hold": {
+      "all": {
+        "raw": 36,
+        "dedup": 27,
+        "groups": {
+          "all_price_drops": {
+            "n": 27,
+            "months": 12,
+            "3": {
+              "mean_net": -0.011915013378232102,
+              "median_net": -0.006227062037219566,
+              "win": 0.2222222222222222,
+              "mean_gross": -0.002982050164173033,
+              "monthly_bootstrap_95": [
+                -0.016423110106716408,
+                -0.006084019119606379
+              ]
+            },
+            "6": {
+              "mean_net": -0.008915023913251751,
+              "median_net": -0.004255882609226158,
+              "win": 0.37037037037037035,
+              "mean_gross": 4.50612547850537e-05,
+              "monthly_bootstrap_95": [
+                -0.01416908204424126,
+                -0.0027659997667502396
+              ]
+            },
+            "24": {
+              "mean_net": -0.003855747457144466,
+              "median_net": -0.0003714701773898099,
+              "win": 0.48148148148148145,
+              "mean_gross": 0.005150077025914881,
+              "monthly_bootstrap_95": [
+                -0.017081646144082748,
+                0.009184474407499234
+              ]
+            }
+          },
+          "event_OI_down": {
+            "n": 15,
+            "months": 9,
+            "3": {
+              "mean_net": -0.012856393051205568,
+              "median_net": -0.013298192637638317,
+              "win": 0.26666666666666666,
+              "mean_gross": -0.003931940552421994,
+              "monthly_bootstrap_95": [
+                -0.020599229172154974,
+                -0.005980855174685779
+              ]
+            },
+            "6": {
+              "mean_net": -0.011052428043682746,
+              "median_net": -0.010066181222989967,
+              "win": 0.2,
+              "mean_gross": -0.0021116664689898737,
+              "monthly_bootstrap_95": [
+                -0.021434036107010637,
+                -0.0014802709109159463
+              ]
+            },
+            "24": {
+              "mean_net": -0.004538681768949404,
+              "median_net": -0.0003714701773898099,
+              "win": 0.4666666666666667,
+              "mean_gross": 0.004460968521436655,
+              "monthly_bootstrap_95": [
+                -0.023428765204347154,
+                0.013145691557455944
+              ]
+            }
+          },
+          "event_OI_up_perp_sell": {
+            "n": 11,
+            "months": 5,
+            "3": {
+              "mean_net": -0.011332266021001963,
+              "median_net": -0.006227062037219566,
+              "win": 0.18181818181818182,
+              "mean_gross": -0.0023940343727740687,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.006500977049549056,
+              "median_net": 0.005476214337222007,
+              "win": 0.6363636363636364,
+              "mean_gross": 0.002480932751107874,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.0027626025715660803,
+              "median_net": 0.00016292780105531257,
+              "win": 0.5454545454545454,
+              "mean_gross": 0.006253104687957579,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "event_both_sell": {
+            "n": 25,
+            "months": 12,
+            "3": {
+              "mean_net": -0.012462082159105457,
+              "median_net": -0.010123420996516197,
+              "win": 0.24,
+              "mean_gross": -0.003534064820513847,
+              "monthly_bootstrap_95": [
+                -0.01698391125642603,
+                -0.006135820123465781
+              ]
+            },
+            "6": {
+              "mean_net": -0.0097856840723732,
+              "median_net": -0.00686041952493277,
+              "win": 0.36,
+              "mean_gross": -0.0008334702669000204,
+              "monthly_bootstrap_95": [
+                -0.01476044346126139,
+                -0.0031505759153526206
+              ]
+            },
+            "24": {
+              "mean_net": -0.003948772328330197,
+              "median_net": -0.0003714701773898099,
+              "win": 0.48,
+              "mean_gross": 0.005056211146350775,
+              "monthly_bootstrap_95": [
+                -0.017731869026540795,
+                0.010447429866381535
+              ]
+            }
+          },
+          "event_spot_buy_perp_sell": {
+            "n": 2,
+            "months": 2,
+            "3": {
+              "mean_net": -0.0050766536173151855,
+              "median_net": -0.0050766536173151855,
+              "win": 0.0,
+              "mean_gross": 0.003918133040087146,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": 0.001968228075766354,
+              "median_net": 0.001968228075766354,
+              "win": 0.5,
+              "mean_gross": 0.01102670527584848,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.0026929365673228345,
+              "median_net": -0.0026929365673228345,
+              "win": 0.5,
+              "mean_gross": 0.006323400520466205,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "price_bounce_ge_0.3pct": {
+            "n": 13,
+            "months": 11,
+            "3": {
+              "mean_net": -0.01090280907499162,
+              "median_net": -0.005457316852371608,
+              "win": 0.3076923076923077,
+              "mean_gross": -0.0019606948426209836,
+              "monthly_bootstrap_95": [
+                -0.019936435298675725,
+                -0.0016208514771679078
+              ]
+            },
+            "6": {
+              "mean_net": -0.012356506717415018,
+              "median_net": -0.00686041952493277,
+              "win": 0.3076923076923077,
+              "mean_gross": -0.003427534904714685,
+              "monthly_bootstrap_95": [
+                -0.02368924596231319,
+                -0.0023201395247999953
+              ]
+            },
+            "24": {
+              "mean_net": 0.0009066998754583619,
+              "median_net": 0.0015012472908471075,
+              "win": 0.5384615384615384,
+              "mean_gross": 0.009955580135507595,
+              "monthly_bootstrap_95": [
+                -0.02150661854597565,
+                0.017619875772789794
+              ]
+            }
+          },
+          "bounce_dual_buy": {
+            "n": 9,
+            "months": 7,
+            "3": {
+              "mean_net": -0.013326377440616858,
+              "median_net": -0.006227062037219566,
+              "win": 0.3333333333333333,
+              "mean_gross": -0.004406173921747605,
+              "monthly_bootstrap_95": [
+                -0.024699053377396987,
+                -0.003052622106851299
+              ]
+            },
+            "6": {
+              "mean_net": -0.01681078480506024,
+              "median_net": -0.00686041952493277,
+              "win": 0.2222222222222222,
+              "mean_gross": -0.00792208270887302,
+              "monthly_bootstrap_95": [
+                -0.03236820345072406,
+                -0.0034961516124309283
+              ]
+            },
+            "24": {
+              "mean_net": 0.0036718487922761233,
+              "median_net": 0.0017830542196011212,
+              "win": 0.6666666666666666,
+              "mean_gross": 0.01274572788733424,
+              "monthly_bootstrap_95": [
+                -0.02872634463525825,
+                0.024676510785163624
+              ]
+            }
+          },
+          "bounce_dual_buy_OI_up": {
+            "n": 3,
+            "months": 3,
+            "3": {
+              "mean_net": -0.027812900752267722,
+              "median_net": -0.04086264947425211,
+              "win": 0.3333333333333333,
+              "mean_gross": -0.019023665299500763,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.03956773623589693,
+              "median_net": -0.060376649946508376,
+              "win": 0.3333333333333333,
+              "mean_gross": -0.030884772525322512,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": 0.0007012188108046861,
+              "median_net": 0.012207802291932524,
+              "win": 0.6666666666666666,
+              "mean_gross": 0.009748241381670741,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "bounce_OI_down_spot_nonpositive": {
+            "n": 2,
+            "months": 2,
+            "3": {
+              "mean_net": -0.016591970987755167,
+              "median_net": -0.016591970987755167,
+              "win": 0.0,
+              "mean_gross": -0.007701290665193594,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.004254896258018059,
+              "median_net": -0.004254896258018059,
+              "win": 0.5,
+              "mean_gross": 0.004747319647233295,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.011928657551631083,
+              "median_net": -0.011928657551631083,
+              "win": 0.0,
+              "mean_gross": -0.002995817690219449,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "bounce_perp_buy_spot_nonpositive": {
+            "n": 4,
+            "months": 4,
+            "3": {
+              "mean_net": -0.005449780252334835,
+              "median_net": -0.0045044394845924485,
+              "win": 0.25,
+              "mean_gross": 0.0035416330854139144,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.002334381020213272,
+              "median_net": -0.0014378560009959407,
+              "win": 0.5,
+              "mean_gross": 0.006685197654641567,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.005314885187381602,
+              "median_net": -0.0035961553283401226,
+              "win": 0.25,
+              "mean_gross": 0.0036777476938976428,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "no_bounce_perp_sell_OI_up": {
+            "n": 3,
+            "months": 3,
+            "3": {
+              "mean_net": -0.011518274886584523,
+              "median_net": -0.010123420996516197,
+              "win": 0.3333333333333333,
+              "mean_gross": -0.002581724885559263,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "6": {
+              "mean_net": -0.002201827670455625,
+              "median_net": 0.0037352297362642783,
+              "win": 0.6666666666666666,
+              "mean_gross": 0.006818949377224752,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            },
+            "24": {
+              "mean_net": -0.00829328470303714,
+              "median_net": -0.00998575335956986,
+              "win": 0.3333333333333333,
+              "mean_gross": 0.0006724214121537712,
+              "monthly_bootstrap_95": [
+                null,
+                null
+              ]
+            }
+          },
+          "OI_down_event_then_bounce_dual_buy": {
+            "n": 7,
+            "months": 6,
+            "3": {
+              "mean_net": -0.010131924325764628,
+              "median_net": -0.002473198008049793,
+              "win": 0.42857142857142855,
+              "mean_gross": -0.001182840768689781,
+              "monthly_bootstrap_95": [
+                -0.02352459374523778,
+                -0.0003583802952829007
+              ]
+            },
+            "6": {
+              "mean_net": -0.013470585629112424,
+              "median_net": -0.00686041952493277,
+              "win": 0.14285714285714285,
+              "mean_gross": -0.004551685850771988,
+              "monthly_bootstrap_95": [
+                -0.034253032482455203,
+                -0.001634380694709836
+              ]
+            },
+            "24": {
+              "mean_net": -0.0030980736220275035,
+              "median_net": 0.0015012472908471075,
+              "win": 0.5714285714285714,
+              "mean_gross": 0.005914600750048444,
+              "monthly_bootstrap_95": [
+                -0.0451159754248678,
+                0.024426894867895732
+              ]
+            }
+          }
+        }
+      },
+      "morning": {
+        "raw": 0,
+        "dedup": 0,
+        "groups": {
+          "all_price_drops": {
+            "n": 0,
+            "months": 0
+          },
+          "event_OI_down": {
+            "n": 0,
+            "months": 0
+          },
+          "event_OI_up_perp_sell": {
+            "n": 0,
+            "months": 0
+          },
+          "event_both_sell": {
+            "n": 0,
+            "months": 0
+          },
+          "event_spot_buy_perp_sell": {
+            "n": 0,
+            "months": 0
+          },
+          "price_bounce_ge_0.3pct": {
+            "n": 0,
+            "months": 0
+          },
+          "bounce_dual_buy": {
+            "n": 0,
+            "months": 0
+          },
+          "bounce_dual_buy_OI_up": {
+            "n": 0,
+            "months": 0
+          },
+          "bounce_OI_down_spot_nonpositive": {
+            "n": 0,
+            "months": 0
+          },
+          "bounce_perp_buy_spot_nonpositive": {
+            "n": 0,
+            "months": 0
+          },
+          "no_bounce_perp_sell_OI_up": {
+            "n": 0,
+            "months": 0
+          },
+          "OI_down_event_then_bounce_dual_buy": {
+            "n": 0,
+            "months": 0
+          }
+        }
+      }
+    }
+  },
+  "method": "30m fixed windows return <= -.02 (decimal); event OI at start/end, CVD divided by volume, then 45m reaction +15m assumed publication/execution lag. Entry open 90m after event start. 24h cooldown once per split/cohort, before grouping. All return horizons complete. 0.45% each side. Bootstraps by calendar month, not adjusted for multiple comparisons. Historical event clocks only, not strict point-in-time. No liquidation coverage in main joined test. No optimization."
+}
