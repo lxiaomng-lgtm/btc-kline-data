@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_date": "2026-12-18",
+  "recorded_date": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "repository": "lxiaomng-lgtm/btc-kline-data",
   "note": "指向实际数据分支；本中心分支不是实时行情源。README-declared 表示由现有研究说明列出，本次未独立读取完整文件。",
@@ -153,6 +153,15 @@
       "source": "Bitstamp BTC/USD、Binance BTCUSDT/BTCUSD_PERP、OKX BTC-USDT-SWAP，详见 sources.txt",
       "coverage": "北京时间 2026-12-17 00:00 至 18 日 08:00。raw/ 原始 JSON，minutes.csv 1m 双 CVD，positions.csv 5m 双 OI，funding.csv 实际费率，liquidations.csv 分向事件，liq_1m.csv，windows.csv 与 supplement.csv 45m/3h/24h",
       "missing": "OKX 17日08:48起部分样本，分页差异见 pagination_check.json。缺全市场清算、预测费率、线性直接USD和多所完整覆盖。"
+    },
+    {
+      "id": "D10",
+      "ref": "research-d10-20261221",
+      "path": "research/event_studies/D10/",
+      "status": "PARTIAL",
+      "source": "Binance official BTCUSDT spot/linear perp 1m, 5m native & USDT nominal OI, actual funding; Bitstamp 15m",
+      "coverage": "2026-12-21 05:00–08:45 BJT; focus 05:30–07:15; raw_and_windows.json and README.md read back",
+      "missing": "BTC long/short liquidation history, inverse OI and other venues, predicted funding, synchronized mark price; forward returns not yet elapsed"
     }
   ],
   "missing_private_sources": [
