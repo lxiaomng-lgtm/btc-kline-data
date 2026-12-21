@@ -162,6 +162,15 @@
       "source": "Binance official BTCUSDT spot/linear perp 1m, 5m native & USDT nominal OI, actual funding; Bitstamp 15m",
       "coverage": "2026-12-21 05:00–08:45 BJT; focus 05:30–07:15; raw_and_windows.json and README.md read back",
       "missing": "BTC long/short liquidation history, inverse OI and other venues, predicted funding, synchronized mark price; forward returns not yet elapsed"
+    },
+    {
+      "id": "D11",
+      "ref": "research-d11-intraday-20261221",
+      "path": "research/event_studies/D11/",
+      "status": "PARTIAL",
+      "source": "main/history/15m/ Bitstamp BTC/USD 62 monthly CSV SHA manifest, verified 180130 candles",
+      "coverage": "2021-11-01–2026-12-21 08:30 BJT; 1876 full days; 30m and 1h timing, DST/weekend, forward 3/6/24h with 0.45% each side, pre-Dec historical holdout. results.json and README.md exact readback.",
+      "missing": "Same-scope minute OI, dual CVD, liquidation, funding observations and prospectively locked independent samples. D10 outcomes not yet elapsed."
     }
   ],
   "missing_private_sources": [
