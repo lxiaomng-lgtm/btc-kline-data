@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-22",
+  "observed_at": "2026-12-22T19:25:14.506+08:00",
+  "spot": {
+    "trade": {
+      "price_usd": "45445.55",
+      "time": "2026-12-22T19:24:57.000+08:00",
+      "age_seconds": 17.506
+    },
+    "close": 45521.91,
+    "latest_close_at": "2026-12-22T19:15:00.000+08:00",
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "missing": 0,
+      "invalid_ohlcv": 0
+    },
+    "returns_pct": {
+      "3": 0.1680693348718787,
+      "12": 1.4663863232973195,
+      "24": -0.16308351538403265,
+      "96": 0.948190160492457
+    },
+    "high24": 45861.63,
+    "low24": 44425.9
+  },
+  "descriptive_tests": [
+    {
+      "h": 0.75,
+      "entry": 46457.48,
+      "exit": 46412.95,
+      "gross": -0.09585108791955177,
+      "net": -0.9909586538663806
+    },
+    {
+      "h": 3,
+      "entry": 46457.48,
+      "exit": 46419.19,
+      "gross": -0.08241945107655413,
+      "net": -0.9776473599710123
+    },
+    {
+      "h": 6,
+      "entry": 46457.48,
+      "exit": 46785,
+      "gross": 0.7049887337840843,
+      "net": -0.19729408755828626
+    },
+    {
+      "h": 24,
+      "entry": 46457.48,
+      "exit": 45038.06,
+      "gross": -3.0553099307151554,
+      "net": -3.923901741008773
+    }
+  ],
+  "anchor": "2026-12-20T19:30:00+08:00",
+  "method": "post hoc close-to-close, anchor before report, fee .004 and slippage .0005 per side, cash baseline zero; not forward or OOS",
+  "market": {
+    "snapshot": "2026-12-22T16:30:45+08:00",
+    "okx_btc": 31441.4454,
+    "contracts": 3144144.54,
+    "usd": 1423137287.28,
+    "prior_btc": 31882.7807,
+    "prior_usd": 1479593768.78,
+    "funding_pct": 0.00079212694,
+    "spot_cvd_15m_btc": 74.08078,
+    "okx_3h_imbalance_pct": 1.520767,
+    "expired": true,
+    "external": {
+      "source": "https://blockmetric.io/bitcoin-today",
+      "window": "08:00–14:45 BJT",
+      "long_usd": 15000000,
+      "short_usd": 19500000,
+      "perp_cvd_usd": -115000000,
+      "usd_oi_change_pct": -3.2
+    },
+    "synchronized_windows": null
+  },
+  "etf": {
+    "session": "2026-12-21",
+    "total_usd_m": -216.6,
+    "funds": {
+      "IBIT": -102,
+      "FBTC": -100.8,
+      "BITB": 1,
+      "TBIT": -23.5,
+      "BTC": 8.7
+    },
+    "both_pages_agree": true,
+    "formal_final": "2026-12-11"
+  },
+  "quality": {
+    "asof": "16:30 BJT",
+    "valid": 6,
+    "expected": 21,
+    "rolling_valid": 218,
+    "rolling_expected": 780,
+    "receipts": 8,
+    "clock_expected": 99
+  },
+  "forward": {
+    "receipts": 251,
+    "eligible": 66,
+    "development_3h": 7,
+    "development_6h": 8,
+    "validation": 0,
+    "forward": 0
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending",
+      "reason": "no exhaustive receipt pairing; cross-day comparison not eligible"
+    }
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "Dec21 record 404; not backfilled",
+    "no synchronized OI/CVD/liquidations",
+    "no exhaustive archive or D09 recomputation",
+    "no new historical backtest"
+  ],
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-12-22.json",
+    "research/ai_loop/2026-12-20.json",
+    "research/ai_loop/2026-11-27.json",
+    "Bitstamp independent plugin",
+    "https://farside.co.uk/btc/",
+    "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+    "https://blockmetric.io/bitcoin-today"
+  ],
+  "no_strategy_changes": true
+}
