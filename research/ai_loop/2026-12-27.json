@@ -1,0 +1,143 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-27",
+  "observed_at_bjt": "2026-12-27T19:51:26.872+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-12-27.json",
+    "research/ai_loop/2026-11-27.json",
+    "Bitstamp BTC plugin",
+    "https://blockmetric.io/bitcoin-today",
+    "https://farside.co.uk/btc/",
+    "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+  ],
+  "snapshot": {
+    "trade": 49945.39,
+    "trade_time": "19:51:20",
+    "trade_age_seconds": 6.872,
+    "close": 49822.43,
+    "close_time": "19:45",
+    "validation": {
+      "count": 192,
+      "missing": 0,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "invalid": 0
+    },
+    "returns_pct": {
+      "m45": 0.129386,
+      "h3": 0.098547,
+      "h6": 1.231769,
+      "h24": 1.239072
+    },
+    "range24": [
+      48920,
+      49898
+    ],
+    "daily_generated": "2026-12-27T17:30:42.605256+08:00",
+    "okx": {
+      "btc": 35211.5648,
+      "contracts": 3521156.48,
+      "usd": 1753733111.8,
+      "prior_btc": 34576.91,
+      "prior_source": "Dec25 conversation report, archive 404",
+      "change_pct": 1.8354873237660607,
+      "funding_indicated_pct": 0.00255702347,
+      "funding_period_hours": 8
+    },
+    "spot_cvd_15m_btc": -79.71502,
+    "okx_all_contracts_3h_imbalance": 0.1080989327,
+    "perp_cvd_external": {
+      "usd": 223298318,
+      "window": "08:00–18:38 BJT",
+      "venues": [
+        "Hyperliquid",
+        "Binance",
+        "Bybit"
+      ]
+    },
+    "liquidations_external": {
+      "long_usd": 983781,
+      "short_usd": 11879810,
+      "window": "08:00–18:38 BJT; Hyperliquid through 17:00",
+      "venues": 7
+    },
+    "etf": {
+      "session": "2026-12-24",
+      "IBIT": 135.7,
+      "FBTC": 140.8,
+      "BITB": 5.2,
+      "total_usd_m": 281.7,
+      "week_total_usd_m": 7.6,
+      "dual_source_match": true
+    },
+    "quality": {
+      "today_valid": 8,
+      "today_expected": 22,
+      "cumulative_valid": 270,
+      "cumulative_expected": 940,
+      "receipts": 315,
+      "eligible": 78,
+      "development_3h": 9,
+      "development_6h": 10,
+      "validation": 0,
+      "forward": 0
+    },
+    "shadow": {
+      "three_return_pct": -0.1372675072,
+      "fill_count": 13,
+      "fee_usd": 13.9448597,
+      "cash_return_pct": 0
+    }
+  },
+  "analysis": {
+    "case26": {
+      "kind": "retrospective descriptive, not frozen prediction",
+      "entry_close_time": "2026-12-26T19:15:00+08:00",
+      "entry": 49325.42,
+      "exit_prices": [
+        49238.61,
+        49385.85,
+        49381.49,
+        49745.28
+      ],
+      "horizons_minutes": [
+        45,
+        180,
+        360,
+        1440
+      ],
+      "net_pct": [
+        -1.070384,
+        -0.774551,
+        -0.783311,
+        -0.052389
+      ],
+      "cost": "fee .004 and slippage .0005 per side; close proxy",
+      "baseline": 0
+    },
+    "interpretation": "Short liquidations and positive perpetual CVD support contemporaneous short covering; net OI growth across days does not establish intraday position changes; negative single spot bucket does not establish broad spot withdrawal. No leading evidence.",
+    "new_backtest_executed": false
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending; exhaustive receipt matching not performed"
+    }
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "Funding/OI/spot snapshot expired at research time",
+    "Binance 451 Bybit 403",
+    "Dec25 and Dec26 archive paths 404",
+    "No synchronized full windows or D09 recomputation",
+    "No historical archive exhaustive audit",
+    "No out-of-sample evidence"
+  ],
+  "next_steps": [
+    "Match archived OI receipt pairs and executable quotes under original hypothesis",
+    "Compare persistent spot flow versus price-only baseline",
+    "No changes to strategies or collection"
+  ]
+}
