@@ -1,0 +1,142 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-29",
+  "observed_at_bjt": "2026-12-29T19:49:50.497+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-12-29.json",
+    "research/ai_loop/2026-12-27.json",
+    "research/ai_loop/2026-11-27.json",
+    "Bitstamp BTC plugin",
+    "https://blockmetric.io/coins/BTC/liquidations",
+    "https://blockmetric.io/bitcoin-today",
+    "https://farside.co.uk/btc/",
+    "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+  ],
+  "snapshot": {
+    "trade": 48309.31,
+    "trade_time": "19:49:31",
+    "trade_age_seconds": 19.497,
+    "close": 48402.22,
+    "close_time": "19:45",
+    "validation": {
+      "count": 192,
+      "missing": 0,
+      "duplicates": 0,
+      "bad_intervals": 0,
+      "invalid": 0
+    },
+    "returns_pct": {
+      "m45": 0.276867,
+      "h3": -0.759605,
+      "h6": -1.499439,
+      "h24": 0.318351
+    },
+    "range24": [
+      48058.05,
+      49258.21
+    ],
+    "daily_generated": "2026-12-29T17:50:20.514840+08:00",
+    "okx": {
+      "btc": 33567.1297,
+      "contracts": 3356712.97,
+      "usd": 1633252332.822,
+      "prior_btc": 35211.5648,
+      "prior_usd": 1753733111.8,
+      "change_btc": -1644.4351,
+      "change_pct": -4.670156,
+      "usd_change_pct": -6.869961,
+      "funding_indicated_pct": 0.00024248154967,
+      "funding_period_hours": 8,
+      "settlement": "2026-12-30T00:00:00+08:00"
+    },
+    "spot_cvd_15m_btc": -3.53143,
+    "okx_all_contracts_3h_imbalance": -0.07068533893,
+    "liquidations_external": {
+      "asof": "2026-12-29T19:25:00+08:00",
+      "long24": 29585574,
+      "short24": 30366228,
+      "long4h": 19413048,
+      "short4h": 942834,
+      "hyperliquid_complete": "19:00",
+      "venues": 7
+    },
+    "external_taker_flow": {
+      "usd": -179352901,
+      "window": "08:00–16:00 BJT",
+      "scope": "external BTC taker flow; exact venue coverage not reverified"
+    },
+    "etf": {
+      "session": "2026-12-28",
+      "IBIT": 78.1,
+      "FBTC": 67.6,
+      "BTC": 2.1,
+      "total_usd_m": 147.8,
+      "dual_source_match": true
+    },
+    "quality": {
+      "today_valid": 5,
+      "today_expected": 23,
+      "receipts": 336,
+      "eligible": 84,
+      "development_3h": 9,
+      "development_6h": 11,
+      "validation": 0,
+      "forward": 0
+    },
+    "shadow": {
+      "three_return_pct": -0.1643886587,
+      "fill_count": 14,
+      "fee_usd": 15.93896919,
+      "cash_return_pct": 0
+    }
+  },
+  "analysis": {
+    "case27": {
+      "kind": "retrospective close proxy, not frozen prediction; first open proxy for 19:45 close",
+      "entry": 49822.01,
+      "exit_prices": [
+        49693.37,
+        49868.68,
+        49943.9,
+        48248.62
+      ],
+      "horizons_minutes": [
+        45,
+        180,
+        360,
+        1440
+      ],
+      "net_pct": [
+        -1.151852,
+        -0.803132,
+        -0.653507,
+        -4.025693
+      ],
+      "cost": "fee .004 and slippage .0005 per side",
+      "baseline": 0
+    },
+    "interpretation": "Cross-day native OI contraction and recent long liquidation dominance support partial deleveraging, not full liquidation or proof of initiator. Different windows. ETF inflows coexist with weakness. No leading evidence.",
+    "new_backtest_executed": false
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending; exhaustive archived receipt matching not performed; cross-day OI not qualifying 3h pair"
+    }
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "OI and funding snapshots expired at research time",
+    "Binance 451 Bybit 403",
+    "Dec28 archive 404",
+    "No synchronized full windows or D09 recomputation",
+    "No exhaustive archive audit or independent validation"
+  ],
+  "next_steps": [
+    "Match archived OI receipt pairs under original hypothesis",
+    "Compare synchronized spot and perpetual flows against price-only baseline",
+    "No changes to strategies or collection"
+  ]
+}
