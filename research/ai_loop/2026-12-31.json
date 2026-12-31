@@ -1,0 +1,154 @@
+{
+  "schema": "btc_ai_loop_v1",
+  "date": "2026-12-31",
+  "observed_at_bjt": "2026-12-31T19:19:41.803+08:00",
+  "sources": [
+    "btc_daily.json",
+    "research/ops/forward_progress.json",
+    "research/ops/daily/2026-12-31.json",
+    "research/flow/research.json",
+    "research/ai_loop/2026-11-27.json",
+    "research/ai_loop/2026-12-29.json",
+    "Bitstamp BTC plugin",
+    "https://blockmetric.io/coins/BTC/liquidations",
+    "https://farside.co.uk/btc/",
+    "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+  ],
+  "snapshot": {
+    "trade": 51056.44,
+    "trade_time": "19:19:40",
+    "trade_age_seconds": 1.803,
+    "close": 51028.71,
+    "close_time": "19:15",
+    "validation": {
+      "count": 192,
+      "duplicates": 0,
+      "missing": 0,
+      "bad_intervals": 0,
+      "invalid": 0
+    },
+    "returns_pct": {
+      "m45": 0.5492417,
+      "h3": 0.01963986,
+      "h6": -0.43411666,
+      "h24": 4.82841232
+    },
+    "range24": [
+      48136.19,
+      51648.12
+    ],
+    "daily_generated": "2026-12-31T18:45:34.621520+08:00",
+    "okx": {
+      "btc": 35590.2073,
+      "contracts": 3559020.73,
+      "usd": 1814175226.91,
+      "prior_btc_reported": 33467.35,
+      "change_pct": 6.343069588718575,
+      "funding_indicated_pct": 0.00392129943565,
+      "settlement": "2027-01-01T00:00:00+08:00",
+      "expired": true
+    },
+    "spot_cvd_15m_btc": 151.53728,
+    "okx_all_contracts_3h_imbalance": 0.00892705894,
+    "liquidations": {
+      "asof": "2026-12-31T18:22:00+08:00",
+      "long24": 27395323,
+      "short24": 322263541,
+      "long4h": 4598176,
+      "short4h": 1346353,
+      "venues": 7,
+      "hyperliquid_complete": "18:00"
+    },
+    "etf": {
+      "session": "2026-12-30",
+      "IBIT": -8.7,
+      "FBTC": 56.7,
+      "MSBT": 2.2,
+      "BTC": 3,
+      "total_usd_m": 53.2,
+      "dual_source_match": true
+    },
+    "quality": {
+      "today_valid": 9,
+      "today_expected": 24,
+      "month_valid": 248,
+      "month_expected": 960,
+      "receipts": 359,
+      "eligible": 89,
+      "development_3h": 9,
+      "development_6h": 11,
+      "validation": 0,
+      "forward": 0
+    },
+    "shadow": {
+      "daily10": 0.03302422418,
+      "daily20": 0.06604844836,
+      "three": -0.23721622909,
+      "three_etf": -0.23721622909,
+      "three_flow": -0.23721622909,
+      "fee": 18.916784878,
+      "fill_count": 16,
+      "buy_hold": -1.6475305124,
+      "cash": 0
+    }
+  },
+  "analysis": {
+    "case30": {
+      "kind": "retrospective close proxy, before prior report, not frozen prediction",
+      "entry": 48866.69,
+      "entry_time": "2026-12-30T19:30:00+08:00",
+      "horizons_minutes": [
+        45,
+        180,
+        360,
+        1440
+      ],
+      "exit_prices": [
+        48652.6,
+        48928.8,
+        48623.11,
+        null
+      ],
+      "net_pct": [
+        -1.3301513,
+        -0.7700042,
+        -1.3899585,
+        null
+      ],
+      "cost": "fee .004 slippage .0005 per side",
+      "baseline": 0,
+      "status24": "not yet due"
+    },
+    "historical_recheck": {
+      "testable": 101,
+      "adjusted_positive": 0,
+      "validation_3h_n": 1464,
+      "price_accuracy": 0.4890710383,
+      "flow_accuracy": 0.5034153005,
+      "holm_p": 1,
+      "trades": 0
+    },
+    "interpretation": "Native OI expands despite large short liquidations; net new contracts coexist with forced closures. Spot local positive, no synchronized full CVD. Recent 4h liquidation dominance reversed. No leading proof.",
+    "new_backtest_executed": false,
+    "monthly": "No promotion; daily shadow positive but one fill, three-cycle negative, no incremental flow benefit; coverage 25.83%, zero independent validation/forward."
+  },
+  "prior_hypotheses": [
+    {
+      "id": "AI-20261127-01",
+      "status": "pending; exhaustive receipt matching not performed; cross-day comparison not eligible"
+    }
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "Dec30 archive 404; prior OI from conversation report",
+    "Binance 451 Bybit 403",
+    "No synchronized 45m/3h/24h flow, D09 not recomputed",
+    "No exhaustive historical receipt audit",
+    "24h case not yet due"
+  ],
+  "next_steps": [
+    "Complete archived receipt pairing under frozen hypothesis",
+    "Evaluate 24h case after maturity",
+    "No strategy or collection changes"
+  ]
+}
